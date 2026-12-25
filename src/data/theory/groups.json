@@ -1,0 +1,135 @@
+[
+	{
+		"id": "sounds-letters-stress-and-pronunciation",
+		"label": "Sounds, letters, stress and pronunciation",
+		"labelUa": "Фонетика, графіка, орфоепія, наголос",
+		"from": 1,
+		"to": 12
+	},
+	{
+		"id": "spelling-of-vowels-and-consonants",
+		"label": "Spelling of vowels and consonants",
+		"labelUa": "Орфографія: голосні та приголосні",
+		"from": 13,
+		"to": 30
+	},
+	{
+		"id": "word-structure-and-word-formation",
+		"label": "Word structure and word formation",
+		"labelUa": "Будова слова і словотвір",
+		"from": 31,
+		"to": 42
+	},
+	{
+		"id": "compound-words-capital-letters-foreign-words",
+		"label": "Compound words, capital letters, foreign words",
+		"labelUa": "Складні слова, велика літера, слова іншомовного походження",
+		"from": 43,
+		"to": 52
+	},
+	{
+		"id": "vocabulary-and-phraseology",
+		"label": "Vocabulary and phraseology",
+		"labelUa": "Лексикологія і фразеологія",
+		"from": 53,
+		"to": 66
+	},
+	{
+		"id": "nouns",
+		"label": "Nouns",
+		"labelUa": "Іменник",
+		"from": 67,
+		"to": 80
+	},
+	{
+		"id": "adjectives",
+		"label": "Adjectives",
+		"labelUa": "Прикметник",
+		"from": 81,
+		"to": 89
+	},
+	{
+		"id": "numerals",
+		"label": "Numerals",
+		"labelUa": "Числівник",
+		"from": 90,
+		"to": 98
+	},
+	{
+		"id": "pronouns",
+		"label": "Pronouns",
+		"labelUa": "Займенник",
+		"from": 99,
+		"to": 105
+	},
+	{
+		"id": "verbs",
+		"label": "Verbs",
+		"labelUa": "Дієслово",
+		"from": 106,
+		"to": 118
+	},
+	{
+		"id": "participles-and-verbal-adverbs",
+		"label": "Participles and verbal adverbs",
+		"labelUa": "Дієприкметник і дієприслівник",
+		"from": 119,
+		"to": 126
+	},
+	{
+		"id": "adverbs",
+		"label": "Adverbs",
+		"labelUa": "Прислівник",
+		"from": 127,
+		"to": 132
+	},
+	{
+		"id": "function-words-interjections-ne-with-parts-of-speech",
+		"label": "Function words, interjections, \"не\" with parts of speech",
+		"labelUa": "Службові частини мови, вигук, «не» з частинами мови",
+		"from": 133,
+		"to": 144
+	},
+	{
+		"id": "word-combinations-sentences-and-their-main-parts",
+		"label": "Word combinations, sentences and their main parts",
+		"labelUa": "Словосполучення, речення, головні члени",
+		"from": 145,
+		"to": 150
+	},
+	{
+		"id": "secondary-parts-and-one-member-sentences",
+		"label": "Secondary parts and one-member sentences",
+		"labelUa": "Другорядні члени та односкладні речення",
+		"from": 151,
+		"to": 156
+	},
+	{
+		"id": "simple-sentences-with-added-elements",
+		"label": "Simple sentences with added elements",
+		"labelUa": "Просте ускладнене речення",
+		"from": 157,
+		"to": 168
+	},
+	{
+		"id": "complex-sentences",
+		"label": "Complex sentences",
+		"labelUa": "Складне речення",
+		"from": 169,
+		"to": 184
+	},
+	{
+		"id": "direct-speech-quotations-dialogue",
+		"label": "Direct speech, quotations, dialogue",
+		"labelUa": "Пряма мова, цитата, діалог",
+		"from": 185,
+		"to": 188
+	},
+	{
+		"id": "styles-texts-and-speech-culture",
+		"label": "Styles, texts and speech culture",
+		"labelUa": "Стилістика, текст і культура мовлення",
+		"from": 189,
+		"to": 196
+	}
+]

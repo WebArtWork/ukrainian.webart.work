@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "Ukrainian",
+	"title": "Ukrainian | Learn it, practise it, prove it",
+	"description": "30 Ukrainian theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"siteUrl": "https://ukrainian.webart.work",
+	"image": "https://ukrainian.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "Ukrainian | Learn it, practise it, prove it",
+		"description": "30 Ukrainian theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "Ukrainian | Learn it, practise it, prove it",
+			"description": "30 Ukrainian theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "Ukrainian theories",
+			"description": "Explore all 30 Ukrainian theories across 19 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Ukrainian theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Ukrainian theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Ukrainian practice",
+			"description": "Ukrainian questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Ukrainian climb",
+			"description": "Ukrainian questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Ukrainian World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Ukrainian handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Ukrainian learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Ukrainian.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your Ukrainian profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/003-stress-words-that-are-often-mispronounced": {
+			"title": "Stress: words that are often mispronounced",
+			"description": "Stress is the stronger pronunciation of one syllable in a word. In Ukrainian it can fall on any syllable, so the correct place in many words has to be remembered. Literary speech r",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/017-alternation-of-u-and-v-i-and-y": {
+			"title": "Alternation of u and v, i and y (у–в, і–й)",
+			"description": "Ukrainian changes у to в and і to й, and back, so that speech sounds smooth. The aim is to avoid several consonants or several vowels in a row. Between consonants we use у and і: б",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/020-the-apostrophe": {
+			"title": "The apostrophe",
+			"description": "The apostrophe shows that a consonant is pronounced hard and that я, ю, є, ї after it stand for two sounds. It is written after the labials б, п, в, м, ф (б’ю, \"I beat\"; п’ять, \"fi",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/022-the-soft-sign": {
+			"title": "The soft sign",
+			"description": "The soft sign ь shows that the consonant before it is soft. It is written after д, т, з, с, ц, л, н and the sound written дз: мідь (copper), кінь (horse), палець (finger), сьогодні",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/024-double-and-lengthened-consonants": {
+			"title": "Double and lengthened consonants",
+			"description": "Two identical consonant letters appear for two reasons. In doubling, two parts of a word meet: від + дати gives віддати (to give back), осін + н gives осінній (autumn, adj.). In le",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/033-word-structure-stem-ending-root-prefix-suffix": {
+			"title": "Word structure: stem, ending, root, prefix, suffix",
+			"description": "A Ukrainian word is built from meaningful parts. The ending changes when the form of the word changes and links it with other words. Everything before the ending is the stem. Insid",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/037-spelling-of-prefixes": {
+			"title": "Spelling of prefixes",
+			"description": "Most Ukrainian prefixes are written the same way in every word. The prefix з- changes to с- before к, п, т, ф, х: сказати (to say), but зробити (to do). The prefixes роз- and без- ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/044-compound-words-one-word-or-hyphenated": {
+			"title": "Compound words: one word or hyphenated",
+			"description": "A compound word has two or more roots. Most compounds with the linking vowel о, е or є are written together: лісостеп (forest steppe). Nouns joining two equal names are hyphenated:",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/049-capital-letters-and-quotation-marks-in-proper-names": {
+			"title": "Capital letters and quotation marks in proper names",
+			"description": "A proper name singles out one person, place, institution, event or work, so it begins with a capital letter. Words like \"river\", \"sea\" or \"street\" are usually lowercase: Чорне море",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/057-paronyms-similar-words-with-different-meanings": {
+			"title": "Paronyms: similar words with different meanings",
+			"description": "Paronyms are words that sound and look alike but have different meanings. They are easy to confuse: адреса is the address where you live, while адрес is a written greeting presente",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/062-idioms-and-their-meanings": {
+			"title": "Idioms and their meanings",
+			"description": "A phraseologism (idiom) is a stable group of words with one meaning as a whole. We do not build it anew each time but take it ready-made from memory. For example, бити байдики (to ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/071-genitive-of-masculine-nouns-ending-a-or-u": {
+			"title": "Genitive of masculine nouns: ending -a or -u (-а, -у)",
+			"description": "Masculine nouns of the second declension take -а (-я) or -у (-ю) in the genitive singular. The choice depends mostly on the meaning of the word. People, animals, distinct objects a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/074-the-vocative-case-in-forms-of-address": {
+			"title": "The vocative case in forms of address",
+			"description": "The vocative is the case we use to address someone. In Ukrainian it has its own endings and is required in correct speech: мамо (mom), друже (friend), Андрію, пане вчителю (sir tea",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/084-comparative-and-superlative-adjectives": {
+			"title": "Comparative and superlative adjectives",
+			"description": "Qualitative adjectives have degrees of comparison. The comparative shows more or less of a quality: новий (new), новіший, більш новий. The superlative shows the most: найновіший, н",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/093-declension-of-cardinal-numerals": {
+			"title": "Declension of cardinal numerals",
+			"description": "Cardinal numerals say how many, and they change by case. The word один (one) changes like an adjective or pronoun, два, три and чотири have their own forms (двох, трьом, чотирма). ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/096-numerals-with-nouns-dates-and-time": {
+			"title": "Numerals with nouns, dates and time",
+			"description": "The number decides the form of the noun. After один (one) the noun is singular: один зошит (one notebook). After два, три, чотири it is in the nominative plural: три зошити. After ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/101-declension-and-spelling-of-pronouns": {
+			"title": "Declension and spelling of pronouns",
+			"description": "Pronouns change by case: я, мене, мені, мною (I, me). After a preposition the forms of він, вона, вони start with н: у нього (at his place), з нею (with her). Negative pronouns wit",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/111-the-imperative-mood": {
+			"title": "The imperative mood",
+			"description": "The imperative mood expresses a request, advice or order. It has forms for ти, ми and ви: читай, читаймо, читайте (read, let us read, read). Some verbs take -и, -імо, -іть: неси, н",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/120-participles-and-the-no-to-forms": {
+			"title": "Participles and the -no, -to forms (-но, -то)",
+			"description": "A participle is a verb form that names a feature by an action: прочитаний (read), зів’ялий (withered). Ukrainian mostly uses passive participles with -н-, -ен-, -єн-, -т- and some ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/129-adverbs-one-word-two-words-or-hyphenated": {
+			"title": "Adverbs: one word, two words or hyphenated",
+			"description": "Many adverbs grew out of a preposition and another word, so they are written together: вранці (in the morning), назавжди (forever). A hyphen appears in по-новому (in a new way), по",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/136-conjunctions-and-words-that-sound-like-them": {
+			"title": "Conjunctions and words that sound like them",
+			"description": "Some conjunctions sound exactly like a combination of two words. A conjunction is written as one word and joins sentence parts or clauses: щоб, якби, зате, проте, також, теж. The c",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/141-writing-not-together-or-apart": {
+			"title": "Writing \"не\" (not) together or apart",
+			"description": "\"Не\" is written together with a word when it creates one new notion or when the word does not exist without it: неправда (untruth), негода (bad weather). It is written apart when i",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/148-the-dash-between-subject-and-predicate": {
+			"title": "The dash between subject and predicate",
+			"description": "A dash stands between the subject and the predicate when the linking verb is missing and both are nouns or numerals in the nominative, or infinitives: Київ – столиця України (Kyiv ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/154-one-member-sentences-and-their-types": {
+			"title": "One-member sentences and their types",
+			"description": "A one-member sentence has only one main member, a predicate or a subject, and the other is not needed for the meaning. Люблю осінь (I love autumn) has only a predicate: the ending ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/158-punctuation-with-items-in-a-series": {
+			"title": "Punctuation with items in a series",
+			"description": "Homogeneous sentence members answer the same question and relate to the same word: Купив яблука, груші, сливи (I bought apples, pears, plums). Commas stand between them when there ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/165-commas-around-detached-attributes-and-adverbial-phrases": {
+			"title": "Commas around detached attributes and adverbial phrases",
+			"description": "A detached part of a sentence is set off by commas. A participial phrase (дієприкметниковий зворот) usually takes commas when it follows the noun it describes: «Лист, написаний баб",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/172-commas-in-compound-sentences": {
+			"title": "Commas in compound sentences",
+			"description": "A compound sentence joins equal simple sentences with coordinating conjunctions such as «і», «а», «але», «або». A comma usually stands between the parts: «Зійшло сонце, і роса забл",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/176-complex-sentences-with-subordinate-clauses-types-and-commas": {
+			"title": "Complex sentences with subordinate clauses: types and commas",
+			"description": "A complex sentence of this kind has a main clause and a subordinate clause. You ask a question from the main clause to the subordinate one: «Ми залишилися вдома (чому?), бо почалас",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/181-sentences-joined-without-conjunctions": {
+			"title": "Sentences joined without conjunctions",
+			"description": "In a безсполучникове речення the parts are joined only by meaning and intonation. The sign depends on the relation between the parts: a comma or a semicolon for enumeration, a colo",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/189-styles-of-speech-and-their-features": {
+			"title": "Styles of speech and their features",
+			"description": "A style is a way of choosing language that fits a purpose and a situation. School textbooks name five main styles: розмовний (conversational), науковий (scientific), художній (lite",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

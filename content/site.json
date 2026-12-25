@@ -1,0 +1,63 @@
+{
+	"name": "Ukrainian",
+	"title": "Ukrainian | Learn it, practise it, prove it",
+	"description": "{theories} Ukrainian theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"siteUrl": "https://ukrainian.webart.work",
+	"image": "/seo/cover.jpg",
+	"logo": "/logo.svg",
+	"pages": {
+		"/theory": {
+			"title": "Ukrainian theories",
+			"description": "Explore all {theories} Ukrainian theories across {topics} topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Ukrainian theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Ukrainian theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Ukrainian practice",
+			"description": "Ukrainian questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Ukrainian climb",
+			"description": "Ukrainian questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Ukrainian World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Ukrainian handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Ukrainian learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Ukrainian.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your Ukrainian profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

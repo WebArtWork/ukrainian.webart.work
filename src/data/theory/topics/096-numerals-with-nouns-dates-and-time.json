@@ -1,0 +1,52 @@
+{
+	"n": 96,
+	"slug": "096-numerals-with-nouns-dates-and-time",
+	"title": {
+		"en": "Numerals with nouns, dates and time",
+		"ua": "Числівники з іменниками, дати й час"
+	},
+	"short": {
+		"en": "The number decides the form of the noun. After один (one) the noun is singular: один зошит (one notebook). After два, три, чотири it is in the nominative plural: три зошити. After п’ять and higher numbers it is in the genitive plural: п’ять зошитів. In a compound number only the last word counts: двадцять два зошити. Dates use ordinal numerals (перше вересня, the first of September), and clock time uses them too: о восьмій годині (at eight o’clock).",
+		"ua": "Форму іменника визначає число. Після «один» іменник стоїть в однині: один зошит. Після «два», «три», «чотири» – у називному множини: три зошити. Після «п’ять» і більших чисел – у родовому множини: п’ять зошитів. У складеному числівнику вирішує останнє слово: двадцять два зошити. У датах уживаємо порядкові числівники (перше вересня), у висловах про час теж: о восьмій годині."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "You use numbers every day: prices, age, dates, lessons, trains. A wrong noun form after a number is heard at once, and time expressions copied from another language (calques) sound foreign. The НМТ often asks you to find the correct phrase.",
+			"rules": "In the nominative and accusative the last word of the number governs the noun. After один, одна, одне the noun and the numeral agree: один день (one day), двадцять одна гривня (twenty-one hryvnias). After два (дві), три, чотири the noun takes the nominative plural: два брати (two brothers), дві книжки (two books), чотири вікна (four windows). After п’ять and higher, and after 11–14, it takes the genitive plural: п’ять днів, дванадцять книжок. In the other cases the numeral and the noun usually stand in the same case: з трьома друзями (with three friends), п’яти учням (to five pupils). So first find the case of the whole phrase, then choose the noun form: «Я купив три квитки» (I bought three tickets) is accusative, while «Обійшлися без трьох квитків» (We did without three tickets) is genitive.",
+			"method": "Nouns in -анин, -янин lose -ин in the plural (кияни), so after 2–4 they take the genitive singular: два киянина (two Kyiv residents), три громадянина (three citizens), чотири селянина (four peasants), but п’ять киян, п’ять селян. The words тисяча, мільйон, мільярд, нуль take the genitive plural in every case: з тисячею гривень. After a fraction the noun is in the genitive singular: три чверті години (three quarters of an hour), п’ять десятих метра. Півтора (masculine, neuter) and півтори (feminine) also take the genitive singular: півтора місяця, півтори доби. In «два з половиною метри» the noun follows the whole number: п’ять з половиною метрів. With names of young animals use collective numerals: двоє телят (two calves), троє курчат (three chicks).",
+			"example": "1) Look at the last word of the number, but treat 11–14 as one word. 2) One: singular. Two to four: nominative plural. Five and more, or zero: genitive plural. 3) For a date, use an ordinal numeral and the month in the genitive: сьогодні п’яте травня (today is May 5). If something happens on that date, put the numeral in the genitive without a preposition: п’ятого травня. In a long date only the last word of the year is ordinal: тисяча дев’ятсот дев’яносто першого року. 4) For time ask «Котра година?» (What time is it?) and «О котрій годині?» (At what time?). Full hours: перша година, о першій годині, об одинадцятій (the form об stands before a vowel). Parts of an hour: 7:10 десять хвилин на восьму, 7:15 чверть на восьму, 7:30 пів на восьму, 7:45 за чверть восьма. You may also say п’ять хвилин по сьомій (7:05).",
+			"mistakes": "Choose the correct line: a) чотири киян; b) двадцять два учня; c) тридцять чотири гривні; d) тринадцять столи. Solution: a) is wrong: киянин loses -ин in the plural, so we need чотири киянина. b) is wrong: the last word is два, so двадцять два учні. d) is wrong: тринадцять takes the genitive plural, тринадцять столів. c) is right: чотири governs the nominative plural. Try it: write 9:30 in words and put the noun книжка after 23. (Answer: пів на десяту; двадцять три книжки.)",
+			"practice": "The calque «скільки часу?» should be «котра година?». Do not say «в два часа»: say о другій годині. Instead of «половина восьмого» say пів на восьму: the hour named is the one that is going on. Do not use a masculine noun in the form of the genitive singular after 2–4: чотири столи, not «чотири стола» (nouns like киянин are the exception). Do not decline every word of a date as ordinal: only the last word of the year changes like an adjective.",
+			"related": "Declension of cardinal numerals (#93); Genitive of masculine nouns: ending -a or -u (-а, -у) (#71); Alternation of u and v, i and y (у–в, і–й) (#17)"
+		},
+		"ua": {
+			"idea": "Числа звучать щодня: ціни, вік, дати, уроки, потяги. Неправильну форму іменника після числівника чути одразу, а вислови про час, скальковані з іншої мови, звучать чужо. На НМТ часто треба знайти правильно побудоване словосполучення.",
+			"rules": "У називному та знахідному відмінках останнє слово числівника керує іменником. Після «один», «одна», «одне» іменник і числівник узгоджуються: один день, двадцять одна гривня. Після «два» («дві»), «три», «чотири» іменник має форму називного множини: два брати, дві книжки, чотири вікна. Після «п’ять» і більших чисел, а також після 11–14, потрібен родовий множини: п’ять днів, дванадцять книжок. В інших відмінках числівник та іменник зазвичай стоять в одному відмінку: з трьома друзями, п’яти учням. Тому спершу визначте відмінок усього словосполучення, а вже потім добирайте форму іменника: у реченні «Я купив три квитки» маємо знахідний, а в реченні «Обійшлися без трьох квитків» родовий.",
+			"method": "Іменники на -анин, -янин у множині втрачають -ин (кияни), тому після 2–4 стоять у родовому однини: два киянина, три громадянина, чотири селянина, але п’ять киян, п’ять селян. Слова «тисяча», «мільйон», «мільярд», «нуль» у всіх відмінках вимагають родового множини: з тисячею гривень. Після дробу іменник стоїть у родовому однини: три чверті години, п’ять десятих метра. «Півтора» (чоловічий і середній рід) та «півтори» (жіночий) теж вимагають родового однини: півтора місяця, півтори доби. У вислові «два з половиною метри» іменник залежить від цілого числа: п’ять з половиною метрів. З назвами малят уживаємо збірні числівники: двоє телят, троє курчат.",
+			"example": "1) Подивіться на останнє слово числа, а 11–14 вважайте одним словом. 2) Один: однина. Від двох до чотирьох: називний множини. П’ять і більше або нуль: родовий множини. 3) Для дати беріть порядковий числівник і назву місяця в родовому: сьогодні п’яте травня. Якщо щось відбувається цього дня, числівник ставимо в родовому без прийменника: п’ятого травня. У довгій даті порядковим є лише останнє слово року: тисяча дев’ятсот дев’яносто першого року. 4) Про час питаємо «Котра година?» та «О котрій годині?». Повні години: перша година, о першій годині, об одинадцятій (перед голосним уживаємо «об»). Частини години: 7:10 десять хвилин на восьму, 7:15 чверть на восьму, 7:30 пів на восьму, 7:45 за чверть восьма. Можна сказати й «п’ять хвилин по сьомій» (7:05).",
+			"mistakes": "Виберіть правильний рядок: а) чотири киян; б) двадцять два учня; в) тридцять чотири гривні; г) тринадцять столи. Розв’язання: а) помилка, іменник «киянин» у множині втрачає -ин, тому треба «чотири киянина». б) помилка: останнє слово «два», отже, двадцять два учні. г) помилка: «тринадцять» вимагає родового множини, тринадцять столів. в) правильно: «чотири» керує називним множини. Спробуйте самі: запишіть словами час 9:30 та поставте іменник «книжка» після числа 23. (Відповідь: пів на десяту; двадцять три книжки.)",
+			"practice": "Замість кальки «скільки часу?» правильно «котра година?». Не кажіть «в два часа»: треба «о другій годині». Замість «половина восьмого» кажіть «пів на восьму»: називаємо годину, що саме триває. Після 2–4 не вживайте іменник чоловічого роду у формі родового однини: чотири столи, а не «чотири стола» (виняток становлять іменники на зразок «киянин»). Не перетворюйте на порядкові всі слова дати: як прикметник відмінюється лише останнє слово року.",
+			"related": "Відмінювання кількісних числівників (#93); Родовий відмінок: -а (-я) чи -у (-ю) (#71); Чергування у–в, і–й (#17)"
+		}
+	}
+}

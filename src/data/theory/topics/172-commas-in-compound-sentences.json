@@ -1,0 +1,52 @@
+{
+	"n": 172,
+	"slug": "172-commas-in-compound-sentences",
+	"title": {
+		"en": "Commas in compound sentences",
+		"ua": "Кома в складносурядному реченні"
+	},
+	"short": {
+		"en": "A compound sentence joins equal simple sentences with coordinating conjunctions such as «і», «а», «але», «або». A comma usually stands between the parts: «Зійшло сонце, і роса заблищала» (The sun rose, and the dew began to shine). No comma is put before a single «і» or «або» when the parts share a word: «Навесні тануть сніги і прокидаються річки» (In spring the snow melts and the rivers wake up).",
+		"ua": "Складносурядне речення поєднує рівноправні прості речення сурядними сполучниками: «і», «а», «але», «або». Між частинами зазвичай ставлять кому: «Зійшло сонце, і роса заблищала». Перед одиничним «і» чи «або» кому не ставлять, коли частини мають спільний член: «Навесні тануть сніги і прокидаються річки». Щоб не помилитися, спершу знайдіть граматичні основи, а потім подивіться на сполучник."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "A compound sentence reports several events at once. The comma shows where one grammatical base ends and the next begins. Without it, the subject of the second part may at first look like an object of the first part.",
+			"rules": "A складносурядне речення has at least two parts, each with its own grammatical base (a subject and a predicate, or one main part). The parts are equal: you do not ask a question from one to the other. Three groups of conjunctions join them. Joining: і, й, та (meaning «і»), ні... ні. Contrasting: а, але, проте, однак, зате, та (meaning «але»). Dividing: або, чи, то... то, чи то... чи то. A comma is the normal sign. In some cases it is not needed, and sometimes a dash replaces it.",
+			"method": "A comma stands before the conjunction: «Удень ішов дощ, а ввечері випогодилося» (It rained by day, and it cleared in the evening); «Вітер стих, але море ще шумить» (The wind died down, but the sea still roars). With repeated conjunctions: «То дощ періщить, то сонце пече» (Now the rain lashes, now the sun burns). No comma before a single «і», «й», «та», «або», «чи» in these cases. 1. A shared secondary part: «Увечері стих вітер і замовкли птахи» (In the evening the wind died down and the birds fell silent). 2. A shared parenthetical word: «На щастя, дощ ущух і хмари розійшлися» (Luckily, the rain stopped and the clouds parted). 3. A shared subordinate clause: «Коли ми прийшли, світло вже горіло й гості сиділи за столом» (When we came, the light was on and the guests were at the table). 4. Both parts are questions: «Хто це прийшов і чого йому треба?» (Who has come and what do they want?). 5. Both are commands or wishes: «Нехай світить сонце і співають птахи!» (Let the sun shine and the birds sing!). 6. Both are exclamations: «Яка краса навкруги й який тут спокій!» (What beauty around and what peace here!). 7. Both are naming sentences: «Теплий вечір і лагідна тиша» (A warm evening and gentle silence). A dash is used when the second part brings a sharp contrast or an unexpected, quick result: «Ще мить – і все зникло» (One more moment, and everything vanished).",
+			"example": "Underline the subjects and predicates. If there is only one base with two predicates, this is a simple sentence with a series of predicates, not a compound one. If there are two bases, look at the conjunction. Before «а», «але», «проте», «однак», «зате» put a comma. Before a single «і», «й», «та», «або», «чи» check for a shared word, clause or sentence type. If there is none, put a comma. If the second part is a sudden result, consider a dash.",
+			"mistakes": "Where is a comma NOT needed? А: «Сонце сіло і потягнуло прохолодою». Б: «Надворі морозно а в хаті тепло». В: «Біля річки квакали жаби й дзижчали комарі». Г: «Пролунав дзвоник і коридор ожив». Solution: in А the parts are separate events, so a comma is needed. In Б there is the conjunction «а», so a comma is needed. In Г two bases need a comma. In В both parts share the words «біля річки», so no comma is put. The answer is В. Try it: is a comma needed in «Дідусь читав газету і курив люльку»? (Answer: no, it has one subject and two predicates.)",
+			"practice": "A shared word cancels the comma only with a single joining or dividing conjunction. Before «але» or «а» the comma stays: «Увечері дощ ущух, але вітер не стих» (In the evening the rain stopped, but the wind did not). Repeated conjunctions also keep the comma. A common mistake is to put a comma before every «і» between two predicates of one subject. Another is to miss the comma before «і» when a new subject appears. A third is to think that a shared word cancels the comma when each part has its own time or place: «Удень було тепло, а вночі вдарив мороз» (By day it was warm, and at night frost struck).",
+			"related": "Punctuation with items in a series (#158); Complex sentences with subordinate clauses: types and commas (#176); Sentences joined without conjunctions (#181)"
+		},
+		"ua": {
+			"idea": "Складносурядне речення повідомляє про дві чи кілька подій одразу. Кома показує, де закінчується одна граматична основа й починається інша. Без неї підмет другої частини спершу може здатися ще одним додатком першої, і читачеві доводиться перечитувати.",
+			"rules": "Складносурядне речення має щонайменше дві частини, і кожна має свою граматичну основу (підмет і присудок або один головний член). Частини рівноправні: від однієї до другої не ставлять питання. Їх з’єднують три групи сполучників. Єднальні: і, й, та (у значенні «і»), ні... ні. Протиставні: а, але, проте, однак, зате, та (у значенні «але»). Розділові: або, чи, то... то, чи то... чи то. Звичайний знак тут кома. Інколи вона не потрібна, а інколи замість неї ставлять тире.",
+			"method": "Кому ставлять перед сполучником: «Удень ішов дощ, а ввечері випогодилося»; «Вітер стих, але море ще шумить». Так само з повторюваними сполучниками: «То дощ періщить, то сонце пече». Кому не ставлять перед одиничним «і», «й», «та», «або», «чи» в таких випадках. 1. Є спільний другорядний член: «Увечері стих вітер і замовкли птахи». 2. Є спільне вставне слово: «На щастя, дощ ущух і хмари розійшлися». 3. Є спільна підрядна частина: «Коли ми прийшли, світло вже горіло й гості сиділи за столом». 4. Обидві частини питальні: «Хто це прийшов і чого йому треба?». 5. Обидві спонукальні: «Нехай світить сонце і співають птахи!». 6. Обидві окличні: «Яка краса навкруги й який тут спокій!». 7. Обидві називні: «Теплий вечір і лагідна тиша». Тире ставлять, коли друга частина виражає різке протиставлення або несподіваний, швидкий наслідок: «Ще мить – і все зникло».",
+			"example": "Підкресліть підмети й присудки. Якщо основа одна, а присудків два, це просте речення з однорідними присудками, а не складносурядне. Якщо основ дві, подивіться на сполучник. Перед «а», «але», «проте», «однак», «зате» ставте кому. Перед одиничним «і», «й», «та», «або», «чи» перевірте, чи є спільний член, спільна частина або спільний тип речення. Якщо нічого такого немає, ставте кому. Якщо друга частина є раптовим наслідком, подумайте про тире.",
+			"mistakes": "У якому реченні кома НЕ потрібна? А: «Сонце сіло і потягнуло прохолодою». Б: «Надворі морозно а в хаті тепло». В: «Біля річки квакали жаби й дзижчали комарі». Г: «Пролунав дзвоник і коридор ожив». Розв’язання: в А частини називають окремі події, тому кома потрібна. У Б є сполучник «а», тому кома потрібна. У Г дві основи, і між ними ставлять кому. У В обидві частини мають спільні слова «біля річки», тому коми немає. Відповідь: В. Спробуйте самі: чи потрібна кома в реченні «Дідусь читав газету і курив люльку»? (Відповідь: ні, тут один підмет і два присудки.)",
+			"practice": "Спільний член скасовує кому лише тоді, коли сполучник єднальний чи розділовий і одиничний. Перед «але» чи «а» кома залишається: «Увечері дощ ущух, але вітер не стих». Залишається вона й при повторюваних сполучниках. Типова помилка: ставити кому перед кожним «і» між двома присудками одного підмета. Інша: пропускати кому перед «і», коли з’являється новий підмет. Ще одна: вважати спільним членом час чи місце, коли кожна частина має свої: «Удень було тепло, а вночі вдарив мороз».",
+			"related": "Розділові знаки при однорідних членах (#158); Складнопідрядне речення: види та коми (#176); Безсполучникове складне речення (#181)"
+		}
+	}
+}

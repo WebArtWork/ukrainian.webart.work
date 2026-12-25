@@ -1,0 +1,52 @@
+{
+	"n": 101,
+	"slug": "101-declension-and-spelling-of-pronouns",
+	"title": {
+		"en": "Declension and spelling of pronouns",
+		"ua": "Відмінювання та правопис займенників"
+	},
+	"short": {
+		"en": "Pronouns change by case: я, мене, мені, мною (I, me). After a preposition the forms of він, вона, вони start with н: у нього (at his place), з нею (with her). Negative pronouns with ні- and indefinite ones with де-, аби-, -сь are one word: ніхто (nobody), дехто (some people), хтось (someone). Those with будь-, -небудь, казна-, хтозна- take a hyphen: будь-хто (anyone). A preposition splits some of them: ні в кого, будь з ким.",
+		"ua": "Займенники змінюються за відмінками: я, мене, мені, мною. Після прийменника форми «він», «вона», «вони» мають н: у нього, з нею. Заперечні з ні- та неозначені з де-, аби-, -сь пишемо разом: ніхто, дехто, хтось. З будь-, -небудь, казна-, хтозна- пишемо через дефіс: будь-хто. Якщо всередині є прийменник, деякі з них розпадаються на три слова: ні в кого, будь з ким."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Pronouns replace nouns and appear in almost every sentence. Without the rules people write «до її» instead of до неї, or join words that should be apart. The НМТ checks both the case forms and the spelling.",
+			"rules": "Each pronoun has its own set of forms, and some change the stem completely: я, мене; ми, нас. Spelling of negative and indefinite pronouns depends on the part attached to the pronoun and on whether a preposition stands inside. When a preposition comes between the part and the pronoun, the word breaks into three separate words.",
+			"method": "Personal: я: мене, мені, мене, мною, (на) мені; ти: тебе, тобі, тебе, тобою, тобі; він: його, йому, його, ним, (на) ньому; вона: її, їй, її, нею, (на) ній; вони: їх, їм, їх, ними, (на) них. The reflexive pronoun себе has no nominative: себе, собі, себе, собою, собі. Хто: кого, кому, кого, ким, кому; що: чого, чому, що, чим, чому. Той and цей: того, цього; feminine тієї, цієї; instrumental тією, цією. After a preposition: до нього, для неї, без них. The possessive його, її takes no н: до його брата (to his brother), біля її дому (near her house). Together: ніхто, ніщо, нічий, ніякий, дехто, деякий, абихто, абиякий, хтось, чийсь. With a hyphen: будь-який, хто-небудь, казна-що, хтозна-чий, бозна-який. With a preposition in three words: ні з ким, ні на чому, де в кого, аби з чим, будь на кого, казна з ким. The part -небудь always stays joined: у кого-небудь. Possessive pronouns such as мій (my), наш (our), ваш (your) change much like adjectives: мого, моєму, моїм; нашого, нашим. Весь (all) has всього (усього), всьому, всім, and чий (whose) has чийого, чиєму, чиїм.",
+			"example": "1) Find the case by asking the question of the word: кого? кому? ким? 2) For він, вона, вони check for a preposition: if it governs the pronoun itself, add н. 3) For a negative or indefinite pronoun find the added part. ні-, де-, аби-, -сь: one word. будь-, -небудь, казна-, хтозна-, бозна-: hyphen. 4) Check for a preposition inside: three words, without hyphens. 5) When a thing belongs to the doer of the action, use свій (one’s own): я взяв свою книжку (I took my book), вона назвала своє ім’я (she said her name).",
+			"mistakes": "Which line is written correctly? a) нізким; b) ні з ким; c) будь-у кого; d) хто небудь. Solution: a) is wrong because a preposition separates the parts. b) is right: ні, preposition з, pronoun ким. c) is wrong: with a preposition we write будь у кого. d) is wrong: -небудь takes a hyphen, хто-небудь. Try it: put він after the preposition до, and join казна, the preposition з and the pronoun ким. (Answer: до нього; казна з ким.)",
+			"practice": "Compare «Я бачив його» (I saw him) and «Я стояв біля нього» (I stood near him): the н appears only after a preposition. In «біля його вікна» the preposition belongs to вікна, so there is no н. Stress changes the meaning: ні́кого спитати (there is nobody to ask), but ніко́го не бачу (I see nobody). Do not put a hyphen after ні: ніхто. With a negative pronoun the verb also takes не: ніхто не прийшов (nobody came). Say їхній (their) or їх, both are standard, but never «їхний». In the locative both forms are possible: на ньому and на нім (on it), на чому and на чім (on what).",
+			"related": "Writing \"не\" (not) together or apart (#141); Compound words: one word or hyphenated (#44); Conjunctions and words that sound like them (#136)"
+		},
+		"ua": {
+			"idea": "Займенники замінюють іменники й трапляються майже в кожному реченні. Без правил пишуть «до її» замість «до неї» або зливають слова, які треба писати окремо. На НМТ перевіряють і відмінкові форми, і правопис.",
+			"rules": "Кожен займенник має власний набір форм, а деякі повністю змінюють основу: я, мене; ми, нас. Написання заперечних і неозначених займенників залежить від частини, доданої до займенника, та від прийменника всередині. Коли прийменник стає між цією частиною й займенником, слово пишеться трьома окремими словами.",
+			"method": "Особові: я: мене, мені, мене, мною, (на) мені; ти: тебе, тобі, тебе, тобою, тобі; він: його, йому, його, ним, (на) ньому; вона: її, їй, її, нею, (на) ній; вони: їх, їм, їх, ними, (на) них. Зворотний займенник «себе» не має називного: себе, собі, себе, собою, собі. Хто: кого, кому, кого, ким, кому; що: чого, чому, що, чим, чому. «Той» і «цей»: того, цього; у жіночому роді тієї, цієї; в орудному тією, цією. Після прийменника: до нього, для неї, без них. Присвійні «його», «її» н не мають: до його брата, біля її дому. Разом: ніхто, ніщо, нічий, ніякий, дехто, деякий, абихто, абиякий, хтось, чийсь. Через дефіс: будь-який, хто-небудь, казна-що, хтозна-чий, бозна-який. З прийменником трьома словами: ні з ким, ні на чому, де в кого, аби з чим, будь на кого, казна з ким. Частка -небудь завжди лишається приєднаною: у кого-небудь. Присвійні «мій», «наш», «ваш» і вказівні відмінюються подібно до прикметників: мого, моєму, моїм; нашого, нашим. Займенник «весь» має форми всього (усього), всьому, всім, а «чий»: чийого, чиєму, чиїм.",
+			"example": "1) Визначте відмінок за питанням: кого? кому? ким? 2) Для «він», «вона», «вони» перевірте прийменник: якщо він стосується самого займенника, додайте н. 3) У заперечному чи неозначеному займеннику знайдіть додану частину. ні-, де-, аби-, -сь: разом. будь-, -небудь, казна-, хтозна-, бозна-: через дефіс. 4) Перевірте, чи є прийменник усередині: тоді три слова без дефісів. 5) Коли предмет належить тому, хто виконує дію, уживайте «свій»: я взяв свою книжку, вона назвала своє ім’я.",
+			"mistakes": "Який рядок написано правильно? а) нізким; б) ні з ким; в) будь-у кого; г) хто небудь. Розв’язання: а) помилка, бо прийменник розділяє частини. б) правильно: ні, прийменник «з», займенник «ким». в) помилка: з прийменником пишемо «будь у кого». г) помилка: -небудь пишемо через дефіс, хто-небудь. Спробуйте самі: поставте «він» після прийменника «до» та поєднайте «казна», прийменник «з» і займенник «ким». (Відповідь: до нього; казна з ким.)",
+			"practice": "Порівняйте: «Я бачив його» та «Я стояв біля нього»: н з’являється лише після прийменника. У словосполученні «біля його вікна» прийменник стосується слова «вікна», тому н немає. Наголос змінює значення: ні́кого спитати (немає кого), але ніко́го не бачу. Не ставте дефіс після ні: ніхто. Із заперечним займенником дієслово теж має «не»: ніхто не прийшов. Можна сказати «їхній» або «їх», обидва варіанти нормативні, але не «їхний». У місцевому відмінку можливі обидві форми: на ньому та на нім, на чому та на чім.",
+			"related": "«Не» з різними частинами мови (#141); Складні слова: разом і через дефіс (#44); Сполучники та співзвучні слова (щоб і що б, зате і за те) (#136)"
+		}
+	}
+}

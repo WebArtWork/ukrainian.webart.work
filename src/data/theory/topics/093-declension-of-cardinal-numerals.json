@@ -1,0 +1,52 @@
+{
+	"n": 93,
+	"slug": "093-declension-of-cardinal-numerals",
+	"title": {
+		"en": "Declension of cardinal numerals",
+		"ua": "Відмінювання кількісних числівників"
+	},
+	"short": {
+		"en": "Cardinal numerals say how many, and they change by case. The word один (one) changes like an adjective or pronoun, два, три and чотири have their own forms (двох, трьом, чотирма). Numerals from п’ять (five) have two sets of forms: п’яти and п’ятьох. Сорок, дев’яносто and сто have only the form in -а in most cases. In compound numerals every word is declined: двохсот п’яти.",
+		"ua": "Кількісні числівники означають кількість і змінюються за відмінками. Слово «один» відмінюється як займенник, а два, три й чотири мають свої форми (двох, трьом, чотирма). Числівники від п’яти мають два ряди форм: п’яти та п’ятьох. Сорок, дев’яносто і сто в більшості відмінків мають форму на -а. У складених числівниках відмінюють кожне слово: двохсот п’яти."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Dates, prices, distances and reports are full of numbers. If a numeral stays unchanged, the sentence sounds wrong: not \"з п’ятсот гривень\" but з п’ятисот гривень. The НМТ often asks you to find the correct case form.",
+			"rules": "A numeral takes the case that the sentence asks for. The six cases of numerals are nominative, genitive, dative, accusative, instrumental and locative. By their makeup numerals are simple (one root: сім, seven), complex (two roots in one word: п’ятсот, five hundred) and composite (several words: сорок два, forty-two). Each type has its own pattern. Numerals also name numbers in dates, addresses and calculations, so the same word may stand in different cases in neighboring sentences: п’ять років, близько п’яти років, із п’ятьма друзями.",
+			"method": "Один changes as a pronoun: одного, одному, одним; feminine однієї or одної, instrumental однією or одною. Два: двох, двом, двома. Три: трьох, трьом, трьома. Чотири: чотирьох, чотирьом, чотирма. П’ять to двадцять and тридцять have two forms: genitive п’яти or п’ятьох, instrumental п’ятьма or п’ятьома. Шість gives шести or шістьох, сім gives семи or сімох, вісім gives восьми or вісьмох. In п’ятдесят to вісімдесят only the second part changes: п’ятдесяти, п’ятдесятьма. Сорок, дев’яносто, сто have сорока, дев’яноста, ста in the genitive, dative, instrumental and locative. In двісті to дев’ятсот both parts change: двохсот, двомстам, двомастами, двохстах; п’ятисот, п’ятистам, п’ятьмастами, п’ятистах. Тисяча, мільйон, мільярд change like nouns: тисячею, мільйоном. Обидва (both) gives обох, обом, обома. Один also has a plural: одні, одних, одним. In the locative we say на двох, на трьох, на чотирьох, у п’яти or у п’ятьох, у сорока, у двохстах. Нуль changes like a noun too: нуля, нулем.",
+			"example": "Find the case by a question to the sentence. Split a composite numeral into words. Find the type of each word and give it the ending of its type. Check that all words stand in the same case: у трьохстах сорока п’яти (in three hundred and forty-five). The accusative is like the nominative or the genitive: бачу два столи, бачу двох учнів. It helps to say the numeral word by word and test each one with a short phrase, for example немає сорока, немає трьох. The form of the noun after the numeral is a separate topic, but in the genitive, dative, instrumental and locative it usually agrees with the numeral: двом учням, трьома книжками.",
+			"mistakes": "Task: put 456 (чотириста п’ятдесят шість) in the genitive. Step 1: чотириста is a complex numeral, both parts change: чотирьохсот. Step 2: п’ятдесят changes only in the second part: п’ятдесяти or п’ятдесятьох. Step 3: шість gives шести or шістьох. Result: чотирьохсот п’ятдесяти шести. Try it: put 240 in the instrumental. (Answer: двомастами сорока.)",
+			"practice": "Ordinal numerals follow a different rule, where only the last word changes. The forms п’яти, п’ятдесяти, п’ятсот have no soft sign. Common mistakes: leaving a part of a composite numeral unchanged (\"з двісті п’ять\" instead of з двохсот п’яти); writing \"п’ятидесяти\" instead of п’ятдесяти; saying \"чотирьома\" where the standard form is чотирма; saying \"сорока п’ятьми\" instead of сорока п’ятьма. Do not add an ending to the first part of п’ятдесят, шістдесят, сімдесят or вісімдесят, and do not leave the first part of двісті or п’ятсот unchanged.",
+			"related": "Numerals with nouns, dates and time (#96); The soft sign (#22); The apostrophe (#20)"
+		},
+		"ua": {
+			"idea": "Дати, ціни, відстані та звіти повні чисел. Якщо числівник лишити без змін, речення звучить неправильно: не «з п’ятсот гривень», а з п’ятисот гривень. На НМТ часто треба знайти правильну відмінкову форму.",
+			"rules": "Числівник набуває того відмінка, якого вимагає речення: називного, родового, давального, знахідного, орудного чи місцевого. За будовою числівники бувають прості (один корінь: сім), складні (два корені в одному слові: п’ятсот) і складені (кілька слів: сорок два). Кожен тип має свою модель відмінювання. Один і той самий числівник у сусідніх реченнях може стояти в різних відмінках: п’ять років, близько п’яти років, із п’ятьма друзями.",
+			"method": "Один змінюється як займенник: одного, одному, одним; у жіночому роді однієї або одної, в орудному однією або одною. Два: двох, двом, двома. Три: трьох, трьом, трьома. Чотири: чотирьох, чотирьом, чотирма. Від п’яти до двадцяти, а також тридцять мають дві форми: у родовому п’яти або п’ятьох, в орудному п’ятьма або п’ятьома. Шість має шести або шістьох, сім – семи або сімох, вісім – восьми або вісьмох. У числівниках від п’ятдесяти до вісімдесяти змінюється лише друга частина: п’ятдесяти, п’ятдесятьма. Сорок, дев’яносто, сто в родовому, давальному, орудному й місцевому мають форми сорока, дев’яноста, ста. У числівниках від двохсот до дев’ятисот змінюються обидві частини: двохсот, двомстам, двомастами, двохстах; п’ятисот, п’ятистам, п’ятьмастами, п’ятистах. Тисяча, мільйон, мільярд відмінюються як іменники: тисячею, мільйоном. Обидва має форми обох, обом, обома. Слово «один» має й множину: одні, одних, одним. У місцевому відмінку кажемо на двох, на трьох, на чотирьох, у п’яти або у п’ятьох, у сорока, у двохстах. Нуль також відмінюється як іменник: нуля, нулем.",
+			"example": "Визначте відмінок за питанням у реченні. Розкладіть складений числівник на слова. Визначте тип кожного слова й дайте йому закінчення за цим типом. Перевірте, чи всі слова стоять в одному відмінку: у трьохстах сорока п’яти. Знахідний збігається з називним або родовим: бачу два столи, бачу двох учнів. Зручно вимовляти числівник по словах і перевіряти кожне короткою фразою, наприклад «немає сорока», «немає трьох». Форма іменника після числівника є окремою темою, але в родовому, давальному, орудному й місцевому він зазвичай узгоджується з числівником: двом учням, трьома книжками.",
+			"mistakes": "Завдання: поставте 456 (чотириста п’ятдесят шість) у родовому відмінку. Крок 1: чотириста – складний числівник, змінюються обидві частини: чотирьохсот. Крок 2: у слові п’ятдесят змінюється лише друга частина: п’ятдесяти або п’ятдесятьох. Крок 3: шість має шести або шістьох. Маємо: чотирьохсот п’ятдесяти шести. Спробуйте самі: поставте 240 в орудному відмінку. (Відповідь: двомастами сорока.)",
+			"practice": "Порядкові числівники мають інше правило: у них змінюється лише останнє слово. У формах п’яти, п’ятдесяти, п’ятсот м’якого знака немає. Типові помилки: залишати частину складеного числівника без змін («з двісті п’ять» замість з двохсот п’яти); писати «п’ятидесяти» замість п’ятдесяти; казати «чотирьома», коли нормативна форма чотирма; казати «сорока п’ятьми» замість сорока п’ятьма. Не додавайте закінчення до першої частини слів п’ятдесят, шістдесят, сімдесят, вісімдесят і не залишайте без змін першу частину слів двісті чи п’ятсот.",
+			"related": "Числівники з іменниками, дати й час (#96); М’який знак (#22); Апостроф (#20)"
+		}
+	}
+}

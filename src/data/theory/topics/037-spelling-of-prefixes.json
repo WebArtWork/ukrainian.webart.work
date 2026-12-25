@@ -1,0 +1,52 @@
+{
+	"n": 37,
+	"slug": "037-spelling-of-prefixes",
+	"title": {
+		"en": "Spelling of prefixes",
+		"ua": "Правопис префіксів"
+	},
+	"short": {
+		"en": "Most Ukrainian prefixes are written the same way in every word. The prefix з- changes to с- before к, п, т, ф, х: сказати (to say), but зробити (to do). The prefixes роз- and без- always keep з: розписати (to paint over), безпечний (safe). The prefix пре- shows a very high degree of a quality (премудрий, very wise), при- shows approaching or adding (прибігти, to run up), and прі- occurs in прізвище (surname), прізвисько (nickname), прірва (abyss).",
+		"ua": "Більшість українських префіксів пишуться однаково в усіх словах. Префікс з- перед к, п, т, ф, х переходить у с-: сказати, але зробити. Префікси роз- і без- завжди зберігають з: розписати, безпечний. Префікс пре- вказує на дуже високий ступінь ознаки (премудрий), при- означає наближення чи приєднання (прибігти), а прі- є в словах «прізвище», «прізвисько», «прірва»."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In speech a consonant at the end of a prefix may sound like its neighbor, so writing by ear leads to mistakes. The vowels е and и in unstressed пре- and при- also sound alike. A wrong prefix can even change the meaning, so the choice has to follow a rule.",
+			"rules": "Spelling keeps the prefix stable, except for one change that shows pronunciation: з- becomes с- before the voiceless к, п, т, ф, х. Students remember these five letters with the phrase кафе «Птах» (the café \"Bird\"). The form зі- is used before some groups of consonants to make the word easier to say. The prefixes пре-, при- and прі- are chosen by meaning.",
+			"method": "с-: сказати (to say), спитати (to ask), стиснути (to squeeze), сфотографувати (to photograph), схопити (to grab). з-: зробити (to do), зшити (to sew together), зсунути (to move), зчепити (to couple), зжерти (to devour). зі-: зібрати (to gather), зігнути (to bend), зірвати (to pluck), зійти (to come down), зіпсувати (to spoil). роз- and без- never turn into рос- or бес-: розказати (to tell), розсипати (to spill), безсмертний (immortal), безшумний (noiseless). The same is true of відчинити (to open): the prefix від- keeps д. пре- is used mostly in adjectives and adverbs meaning \"very\": прегарний (very beautiful), пречудовий (wonderful), and also in презирство (contempt). при- means approaching, attaching, closeness or an incomplete action: прилетіти (to fly in), приклеїти (to glue on), пришкільний (next to the school), прилягти (to lie down for a while). прі- appears in the nouns прізвище, прізвисько, прірва.",
+			"example": "Find the prefix and the first letter of the root. For з- or с-, ask whether that letter is in кафе «Птах»: if yes, write с-, otherwise з-. For роз- and без- do not change anything. For пре- or при-, replace the prefix by meaning: if you can say \"very\", choose пре-; if it is about coming closer, adding, being near or doing something a little, choose при-. The three прі- nouns have to be memorized.",
+			"mistakes": "Task: in which row do all words have the prefix с-? A: ..казати, ..фотографувати, ..хилити. B: ..робити, ..питати, ..сунути. C: ..чепити, ..тиснути, ..шити. Solution: check the first letter after the gap. In row A the letters are к, ф, х, all from кафе «Птах», so we write сказати, сфотографувати, схилити. Row B has р and с, row C has ч and ш, which need з-. Answer: A. Try it: which prefix is needed in ..тримати (to hold back) and ..берегти (to save)? (Answer: с- in стримати, з- in зберегти.)",
+			"practice": "Not every с or пр at the start of a word is a prefix: in спати (to sleep) and приз (prize) you should not apply the meaning test mechanically. Typical mistakes are росписати instead of розписати, бесплатний instead of безплатний, and зфотографувати instead of сфотографувати. Students also write прізирство, although прі- is used only in the three nouns and words formed from them. The apostrophe after a prefix, as in з’їхати (to drive down), follows its own rule.",
+			"related": "Word structure: stem, ending, root, prefix, suffix (#33); The apostrophe (#20); Writing \"не\" (not) together or apart (#141)"
+		},
+		"ua": {
+			"idea": "У мовленні приголосний наприкінці префікса може уподібнюватися до сусіднього, тому письмо на слух призводить до помилок. Ненаголошені пре- і при- теж звучать схоже. Неправильний префікс може навіть змінити значення, отже вибирати його треба за правилом.",
+			"rules": "Префікс на письмі здебільшого незмінний. Виняток, який передає вимову: з- переходить у с- перед глухими к, п, т, ф, х. Ці п’ять літер запам’ятовують за допомогою назви кафе «Птах». Форму зі- вживають перед деякими сполученнями приголосних, щоб слово легше вимовлялося. Префікси пре-, при- і прі- вибирають за значенням.",
+			"method": "с-: сказати, спитати, стиснути, сфотографувати, схопити. з-: зробити, зшити, зсунути, зчепити, зжерти. зі-: зібрати, зігнути, зірвати, зійти, зіпсувати. Префікси роз- і без- ніколи не перетворюються на рос- чи бес-: розказати, розсипати, безсмертний, безшумний. Так само не змінюється від- у слові «відчинити»: д зберігається. пре- уживають переважно в прикметниках і прислівниках зі значенням «дуже»: прегарний, пречудовий, а також у слові «презирство». при- означає наближення, приєднання, близькість або неповну дію: прилетіти, приклеїти, пришкільний, прилягти. прі- є в іменниках «прізвище», «прізвисько», «прірва».",
+			"example": "Знайдіть префікс і першу літеру кореня. Щоб вибрати з- чи с-, перевірте, чи ця літера є в назві кафе «Птах»: якщо так, пишіть с-, інакше з-. У роз- і без- нічого не змінюйте. Щоб вибрати пре- чи при-, перевірте значення: якщо можна сказати «дуже», пишіть пре-; якщо йдеться про наближення, приєднання, близькість або дію не повною мірою, пишіть при-. Три іменники з прі- треба запам’ятати.",
+			"mistakes": "Завдання: у якому рядку в усіх словах треба писати префікс с-? А: ..казати, ..фотографувати, ..хилити. Б: ..робити, ..питати, ..сунути. В: ..чепити, ..тиснути, ..шити. Розв’язання: перевіряємо першу літеру після пропуску. У рядку А це к, ф, х, усі з кафе «Птах», тому пишемо «сказати», «сфотографувати», «схилити». У рядку Б є р і с, у рядку В є ч і ш, перед якими потрібен з-. Відповідь: А. Спробуйте самі: який префікс потрібен у словах «..тримати» і «..берегти»? (Відповідь: с- у слові «стримати», з- у слові «зберегти».)",
+			"practice": "Не кожне с чи пр на початку слова є префіксом: у словах «спати» і «приз» не треба механічно перевіряти значення. Типові помилки: «росписати» замість «розписати», «бесплатний» замість «безплатний», «зфотографувати» замість «сфотографувати». Трапляється й написання «прізирство», хоча прі- вживають лише в трьох названих іменниках і похідних від них словах. Апостроф після префікса, як у слові «з’їхати», пишуть за окремим правилом.",
+			"related": "Будова слова: основа й закінчення, корінь, префікс, суфікс (#33); Апостроф (#20); «Не» з різними частинами мови (#141)"
+		}
+	}
+}

@@ -1,0 +1,52 @@
+{
+	"n": 49,
+	"slug": "049-capital-letters-and-quotation-marks-in-proper-names",
+	"title": {
+		"en": "Capital letters and quotation marks in proper names",
+		"ua": "Велика літера та лапки у власних назвах"
+	},
+	"short": {
+		"en": "A proper name singles out one person, place, institution, event or work, so it begins with a capital letter. Words like \"river\", \"sea\" or \"street\" are usually lowercase: Чорне море (the Black Sea), вулиця Івана Франка (Ivan Franko Street). Conventional names of works, newspapers, firms and clubs are also put in quotation marks: газета «Голос України», клуб «Динамо». Names of people and countries need no quotation marks.",
+		"ua": "Власна назва виділяє одну особу, місце, установу, подію чи твір, тому починається з великої літери. Слова на зразок «річка», «море», «вулиця» зазвичай пишуть з малої: Чорне море, вулиця Івана Франка. Умовні назви творів, газет, підприємств і клубів ще й беруть у лапки: газета «Голос України», клуб «Динамо». Імена людей і назви держав лапок не потребують."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "A capital letter helps the reader tell a name from a common word: Земля (the planet Earth) and земля (soil), Надія (a girl's name) and надія (hope). Quotation marks show that a word is used as a conventional name: the hotel «Дніпро» is not the river Дніпро.",
+			"rules": "Each word of a person's name, pseudonym or nickname is capitalized. In long official names of places and institutions often only the first word and the proper names inside have a capital. A conventional name, which does not describe the object directly, goes into quotation marks.",
+			"method": "People: Тарас Григорович Шевченко, Леся Українка, Ярослав Мудрий (Yaroslav the Wise), Данило Галицький (Danylo of Halych). Animals: пес Сірко. Places: Карпати, озеро Світязь, гора Говерла, Велика Британія (Great Britain), Біла Церква (a city, so both words are capitalized), Кривий Ріг. Streets and squares: вулиця Хрещатик, майдан Незалежності. Institutions: Верховна Рада України, Кабінет Міністрів України, Міністерство освіти і науки України, Національний банк України. Highest state posts in official use: Президент України, Прем’єр-міністр України. Holidays and events: Новий рік, Великдень, День незалежності України, Друга світова війна (the Second World War). Space: Чумацький Шлях (the Milky Way), Велика Ведмедиця (the Great Bear). Works and media, in quotation marks: поема «Катерина», повість «Тіні забутих предків», журнал «Дніпро», видавництво «Веселка». Possessive adjectives in -ів or -ин from a name keep the capital: Франкові твори, Лесина пісня. Adjectives with -ськ- are usually lowercase: київський, шевченківський стиль, but a capital appears in the name of an award: Шевченківська премія. Names that have become common words are lowercase: донжуан (a ladies' man), ампер (ampere), рентген (X-ray).",
+			"example": "Ask three questions. Is it the name of one particular object? Then use a capital. Is there a generic word such as місто, гора, вулиця, поема? It usually stays outside the name and lowercase. Is the name conventional, so that you could add a generic word before it, as in кінотеатр «Україна»? Then use quotation marks and capitalize the first word inside them.",
+			"mistakes": "Task: write correctly (м,М)істо (л,Л)ьвів, (т,Т)еатр імені (і,І)вана (ф,Ф)ранка, роман (с,С)обор. Solution: місто is a generic word, so it is lowercase, and Львів is capitalized. In the name of the theater the word театр is written lowercase here, as it is a generic word, and Івана Франка is a person's name. Собор is the title of a novel, so it takes a capital and quotation marks: роман «Собор». Answer: місто Львів, театр імені Івана Франка, роман «Собор». Try it: write (р,Р)ічка (д,Д)еснянка and (г,Г)азета (д,Д)ень. (Answer: річка Деснянка; газета «День».)",
+			"practice": "Students capitalize every word of an institution, although the correct form is Міністерство освіти і науки України. Others capitalize generic words, writing Річка Дніпро. Some put quotation marks around names of people, rivers or cities, which is wrong. Also remember: directions such as на сході (in the east) are lowercase, but народи Сходу (the peoples of the East) name a region. Abbreviations are a separate topic.",
+			"related": "Compound words: one word or hyphenated (#44); Paronyms: similar words with different meanings (#57); The vocative case in forms of address (#74)"
+		},
+		"ua": {
+			"idea": "Велика літера допомагає читачеві відрізнити назву від звичайного слова: Земля як планета і земля як ґрунт, Надія як ім’я і надія як почуття. Лапки показують, що слово вжито як умовну назву: готель «Дніпро» не те саме, що річка Дніпро.",
+			"rules": "В іменах, псевдонімах і прізвиськах людей з великої літери пишуть кожне слово. У довгих офіційних назвах місць та установ часто з великої пишуть лише перше слово й власні назви всередині. Умовну назву, яка прямо не описує предмет, беруть у лапки.",
+			"method": "Люди: Тарас Григорович Шевченко, Леся Українка, Ярослав Мудрий, Данило Галицький. Тварини: пес Сірко. Географія: Карпати, озеро Світязь, гора Говерла, Велика Британія, Біла Церква (місто, тому обидва слова з великої), Кривий Ріг. Вулиці й площі: вулиця Хрещатик, майдан Незалежності. Установи: Верховна Рада України, Кабінет Міністрів України, Міністерство освіти і науки України, Національний банк України. Найвищі державні посади в офіційному вжитку: Президент України, Прем’єр-міністр України. Свята й події: Новий рік, Великдень, День незалежності України, Друга світова війна. Космос: Чумацький Шлях, Велика Ведмедиця. Твори та видання в лапках: поема «Катерина», повість «Тіні забутих предків», журнал «Дніпро», видавництво «Веселка». Присвійні прикметники на -ів, -ин від імен зберігають велику літеру: Франкові твори, Лесина пісня. Прикметники з -ськ- зазвичай пишуть з малої: київський, шевченківський стиль, але в назві нагороди велика: Шевченківська премія. Назви, що стали загальними, пишуть з малої: донжуан, ампер, рентген.",
+			"example": "Поставте три запитання. Чи це назва одного конкретного об’єкта? Тоді велика літера. Чи є родове слово, як-от «місто», «гора», «вулиця», «поема»? Воно зазвичай не входить до назви й пишеться з малої. Чи назва умовна, тобто перед нею можна додати родове слово, як у «кінотеатр “Україна”»? Тоді лапки, а перше слово в них з великої.",
+			"mistakes": "Завдання: напишіть правильно (м,М)істо (л,Л)ьвів, (т,Т)еатр імені (і,І)вана (ф,Ф)ранка, роман (с,С)обор. Розв’язання: «місто» є родовим словом, тому пишемо з малої, а «Львів» з великої. У назві театру слово «театр» тут пишемо з малої як родове, а Івана Франка є ім’ям людини. «Собор» є назвою роману, тому потрібні велика літера й лапки. Відповідь: місто Львів, театр імені Івана Франка, роман «Собор». Спробуйте самі: напишіть (р,Р)ічка (д,Д)еснянка і (г,Г)азета (д,Д)ень. (Відповідь: річка Деснянка; газета «День».)",
+			"practice": "Учні пишуть з великої кожне слово в назві установи, хоча правильно: Міністерство освіти і науки України. Інші пишуть з великої родові слова: «Річка Дніпро». Дехто бере в лапки імена людей, назви річок чи міст, а це помилка. Пам’ятайте також: напрямок «на сході» пишуть з малої, а «народи Сходу» називають регіон. Скорочення є окремою темою.",
+			"related": "Складні слова: разом і через дефіс (#44); Пароніми (#57); Кличний відмінок і звертання (#74)"
+		}
+	}
+}

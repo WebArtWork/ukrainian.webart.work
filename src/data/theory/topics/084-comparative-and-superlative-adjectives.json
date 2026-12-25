@@ -1,0 +1,52 @@
+{
+	"n": 84,
+	"slug": "084-comparative-and-superlative-adjectives",
+	"title": {
+		"en": "Comparative and superlative adjectives",
+		"ua": "Ступені порівняння прикметників"
+	},
+	"short": {
+		"en": "Qualitative adjectives have degrees of comparison. The comparative shows more or less of a quality: новий (new), новіший, більш новий. The superlative shows the most: найновіший, найбільш новий. The simple forms use the suffixes -ш-, -іш- and the prefix най-, the compound ones use більш, менш, найбільш, найменш. Never join both ways: not \"більш новіший\" but новіший.",
+		"ua": "Якісні прикметники мають ступені порівняння. Вищий показує, що ознаки більше чи менше: новий – новіший, більш новий. Найвищий показує найбільший або найменший вияв: найновіший, найбільш новий. Прості форми творять суфіксами -ш-, -іш- і префіксом най-, складені – словами більш, менш, найбільш, найменш. Два способи не поєднують: не «більш новіший», а просто новіший."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "We compare people and things all the time. Without the rule, speakers build forms such as \"самий кращий\" or \"більш вищий\", which are wrong in the literary language. The НМТ often asks you to find the sentence with a correct degree of comparison. Comparing precisely also helps in your own essay or in an answer in class.",
+			"rules": "Only qualitative adjectives, which name a quality that can be greater or smaller, have degrees. The base form is called the positive (теплий, warm). The comparative is simple (one word: тепліший) or compound (two words: більш теплий). The superlative is made from the simple comparative with the prefix най- (найтепліший) or with найбільш, найменш and the base form (найменш теплий). The comparative needs at least two things to compare, stated or understood, while the superlative picks one out of a whole group: найвищий з усіх, найкраща серед подруг.",
+			"method": "The suffix -іш- or -ш- forms the comparative: сильний gives сильніший, старий gives старший, молодий gives молодший, дешевий gives дешевший. The suffixes -к-, -ок-, -ек- often drop out: тонкий gives тонший, глибокий gives глибший, широкий gives ширший, далекий gives дальший. Sounds change: високий gives вищий, низький gives нижчий, вузький gives вужчий, близький gives ближчий, дорогий gives дорожчий. Some forms come from another root: великий gives більший, малий gives менший, поганий gives гірший, добрий gives кращий or ліпший. The prefixes щонай- and якнай- strengthen the superlative and are written together: щонайкращий, якнайшвидший. More examples: розумний gives розумніший, чесний gives чесніший, важкий gives важчий. The adjective гарний has two forms: гарніший and кращий.",
+			"example": "Check that the quality can be compared. Build the simple form by trying the suffix, then watch for a dropped -к- or a change of consonants. For the compound form keep the base adjective: більш глибокий. To name what we compare with, use за (вищий за брата), від (вищий від брата) or ніж (вищий, ніж брат). Degrees are declined like ordinary adjectives and agree with the noun: у кращій школі. In the compound form only the adjective changes by case, while більш, менш, найбільш, найменш stay the same: у більш теплій кімнаті. Words such as набагато, значно or трохи show how big the difference is: набагато старший, трохи вищий.",
+			"mistakes": "Task: form both superlatives from близький (near). Step 1: the simple comparative: the suffix -к- drops out and з changes before -ш-, so ближчий. Step 2: add най-: найближчий. Step 3: the compound form: найбільш близький. Step 4: check that there is no mixing: \"найбільш ближчий\" is wrong. Try it: form the comparative of солодкий and легкий. (Answer: солодший, легший.)",
+			"practice": "Relative adjectives (дерев’яний, wooden) and possessive ones (батьків, father’s) have no degrees. Some qualitative adjectives, such as босий (barefoot) or мертвий (dead), are not compared either. Forms like пречудовий or завеликий show a strong or excessive quality, not a degree of comparison. Common mistakes: \"самий кращий\" instead of найкращий; \"більш кращий\" instead of кращий; \"найбільш цікавіший\" instead of найцікавіший or найбільш цікавий. A comparison also must be complete and logical: compare a thing with a thing of the same kind, for example the height of one tower with the height of another, not with the tower itself.",
+			"related": "Word structure: stem, ending, root, prefix, suffix (#33); The soft sign (#22); Writing \"не\" (not) together or apart (#141)"
+		},
+		"ua": {
+			"idea": "Ми постійно порівнюємо людей і речі. Без правила з’являються форми на зразок «самий кращий» чи «більш вищий», які в літературній мові є помилками. На НМТ часто треба знайти речення з правильно утвореним ступенем порівняння. Уміння порівнювати точно допомагає й у власному творі чи відповіді на уроці.",
+			"rules": "Ступені порівняння мають лише якісні прикметники, тобто ті, що називають ознаку, яка може бути більшою чи меншою. Вихідну форму називають звичайною (теплий). Вищий ступінь буває простим (одне слово: тепліший) або складеним (два слова: більш теплий). Найвищий ступінь творять від простого вищого префіксом най- (найтепліший) або поєднанням найбільш, найменш зі звичайною формою (найменш теплий). Вищий ступінь передбачає порівняння щонайменше двох предметів, названих чи зрозумілих, а найвищий виділяє один із цілої групи: найвищий з усіх, найкраща серед подруг.",
+			"method": "Вищий ступінь творять суфікси -іш- та -ш-: сильний – сильніший, старий – старший, молодий – молодший, дешевий – дешевший. Суфікси -к-, -ок-, -ек- часто випадають: тонкий – тонший, глибокий – глибший, широкий – ширший, далекий – дальший. Відбуваються зміни приголосних: високий – вищий, низький – нижчий, вузький – вужчий, близький – ближчий, дорогий – дорожчий. Деякі форми мають інший корінь: великий – більший, малий – менший, поганий – гірший, добрий – кращий або ліпший. Префікси щонай- та якнай- підсилюють найвищий ступінь і пишуться разом: щонайкращий, якнайшвидший. Ще приклади: розумний – розумніший, чесний – чесніший, важкий – важчий. Прикметник гарний має дві форми: гарніший і кращий.",
+			"example": "Переконайтеся, що ознаку можна порівнювати. Утворюючи просту форму, додайте суфікс і перевірте, чи не випадає -к- та чи не чергуються приголосні. У складеній формі залиште звичайний прикметник: більш глибокий. Щоб назвати те, з чим порівнюють, уживайте «за» (вищий за брата), «від» (вищий від брата) або «ніж» (вищий, ніж брат). Форми ступенів відмінюються як звичайні прикметники й узгоджуються з іменником: у кращій школі. У складеній формі за відмінками змінюється лише прикметник, а слова більш, менш, найбільш, найменш лишаються незмінними: у більш теплій кімнаті. Слова набагато, значно чи трохи показують, наскільки велика різниця: набагато старший, трохи вищий.",
+			"mistakes": "Завдання: утворіть обидві форми найвищого ступеня від слова близький. Крок 1: простий вищий ступінь: суфікс -к- випадає, а з чергується перед -ш-, тому маємо ближчий. Крок 2: додаємо най-: найближчий. Крок 3: складена форма: найбільш близький. Крок 4: перевіряємо, що способи не змішано: «найбільш ближчий» є помилкою. Спробуйте самі: утворіть вищий ступінь від слів солодкий і легкий. (Відповідь: солодший, легший.)",
+			"practice": "Відносні прикметники (дерев’яний) і присвійні (батьків) ступенів не мають. Деякі якісні прикметники, як-от босий чи мертвий, також не порівнюють. Слова на зразок пречудовий чи завеликий передають дуже сильний або надмірний вияв ознаки, а не ступінь порівняння. Типові помилки: «самий кращий» замість найкращий; «більш кращий» замість кращий; «найбільш цікавіший» замість найцікавіший або найбільш цікавий. Порівняння має бути логічним: зіставляють однорідні речі, наприклад висоту однієї вежі з висотою іншої, а не з самою вежею.",
+			"related": "Будова слова: основа й закінчення, корінь, префікс, суфікс (#33); М’який знак (#22); «Не» з різними частинами мови (#141)"
+		}
+	}
+}

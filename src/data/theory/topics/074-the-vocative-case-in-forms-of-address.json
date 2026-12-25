@@ -1,0 +1,52 @@
+{
+	"n": 74,
+	"slug": "074-the-vocative-case-in-forms-of-address",
+	"title": {
+		"en": "The vocative case in forms of address",
+		"ua": "Кличний відмінок і звертання"
+	},
+	"short": {
+		"en": "The vocative is the case we use to address someone. In Ukrainian it has its own endings and is required in correct speech: мамо (mom), друже (friend), Андрію, пане вчителю (sir teacher). The ending depends on the declension, the group and the last sound of the stem. Both the name and the patronymic take the vocative: Олено Петрівно, Іване Миколайовичу.",
+		"ua": "Кличний відмінок уживають тоді, коли до когось прямо звертаються. В українській мові він має власні закінчення, і грамотне мовлення без нього неможливе: мамо, друже, Андрію, пане вчителю. Закінчення залежить від відміни, групи та кінцевого звука основи. В імені та по батькові обидва слова стоять у кличному відмінку: Олено Петрівно, Іване Миколайовичу."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Ukrainian has seven cases, and the vocative is the one for direct address. Using the nominative instead, as in \"Добрий день, Оксана\", is a mistake in formal speech and writing. Polite letters, greetings and talk with teachers all need the right form, and the НМТ checks it. In fiction and songs people also address things and natural forces: вітре (wind), земле (earth).",
+			"rules": "A form of address names the person or thing we speak to. The word changes its ending: брат becomes брате, Ганна becomes Ганно. To choose the ending, find the declension and group of the noun. Before -е the last consonant of the stem may change: козак gives козаче, друг gives друже. Nouns in -ець often give -че: хлопець gives хлопче, кравець gives кравче.",
+			"method": "First declension: hard group takes -о (мамо, сестро, Миколо); soft affectionate words take -ю (матусю, бабусю, Галю); other soft words take -е (земле); after a vowel write -є (Маріє, Софіє, мріє); mixed group takes -е (душе). Second declension masculine: -у after suffixes such as -ик, -ок, -ко and in сину, діду, тату (батьку, синку); -ю in the soft group (учителю, Василю, Сергію, лікарю); -е mostly in the hard group (пане, брате, Степане). Mixed group often takes -у (товаришу). Third declension takes -е (радосте, любове). Male patronymics take -у (Петровичу), female ones take -о (Петрівно). More examples: Микита gives Микито, Наталя gives Наталю, Ілля gives Ілле, Юрій gives Юрію.",
+			"example": "Find the nominative form. Decide whether it is a name, a patronymic, a common noun or a surname. Then take the ending by group and check for a consonant change. In polite address change every common word and name: пані вчителько, Олено Петрівно, друже Тарасе. With a title and a masculine surname, put the title in the vocative: пане Коваленку; the orthography also allows the nominative of the surname here (пане Коваленко). Adjective surnames keep the adjective form: пане Малиновський. Women's surnames such as Коваленко or Мельник do not change: пані Мельник. When you write a letter, check the greeting separately: it usually holds the most forms of address, for instance Шановна Ларисо Григорівно.",
+			"mistakes": "Task: address a man called Ігнат Васильович with the word пан (mister). Step 1: пан is a hard group noun, so пане. Step 2: Ігнат is a hard group masculine name, so Ігнате. Step 3: the patronymic ends in -ич, so Васильовичу. The result is пане Ігнате Васильовичу. Note that each of the three words has its own ending, so do not copy one ending onto the others. Try it: address Софія Андріївна. (Answer: Софіє Андріївно.)",
+			"practice": "Some words have two accepted forms, so check a dictionary if you are unsure. Common mistakes: leaving the nominative (\"пане вчитель\" instead of пане вчителю); writing -е instead of -ю in soft group words (\"учителе\"); forgetting the change of consonants (друг gives друже, not \"другу\"); changing a woman's surname that must stay the same. Commas around forms of address belong to syntax. Adjectives that agree with the noun keep the form of the nominative: шановний добродію, люба сестро.",
+			"related": "Genitive of masculine nouns: ending -a or -u (-а, -у) (#71); Declension and spelling of pronouns (#101); Styles of speech and their features (#189)"
+		},
+		"ua": {
+			"idea": "В українській мові сім відмінків, і кличний служить для прямого звертання. Заміна його називним, як у реченні «Добрий день, Оксана», є помилкою в офіційному та літературному мовленні. Ввічливі листи, вітання й розмова з учителями потребують правильної форми, і на НМТ це перевіряють. У художніх творах і піснях звертаються також до речей і явищ природи: вітре, земле.",
+			"rules": "Звертання називає того, до кого мовець говорить. Слово змінює закінчення: брат – брате, Ганна – Ганно. Щоб вибрати закінчення, визначте відміну та групу іменника. Перед -е кінцевий приголосний основи може чергуватися: козак – козаче, друг – друже. Іменники на -ець часто мають -че: хлопець – хлопче, кравець – кравче.",
+			"method": "Перша відміна: тверда група має -о (мамо, сестро, Миколо); пестливі слова м’якої групи мають -ю (матусю, бабусю, Галю); інші слова м’якої групи мають -е (земле); після голосного пишуть -є (Маріє, Софіє, мріє); мішана група має -е (душе). Друга відміна чоловічого роду: -у після суфіксів на зразок -ик, -ок, -ко та у словах сину, діду, тату (батьку, синку); -ю в м’якій групі (учителю, Василю, Сергію, лікарю); -е переважно у твердій групі (пане, брате, Степане). Слова мішаної групи часто мають -у (товаришу). Третя відміна має -е (радосте, любове). Чоловічі імена по батькові мають -у (Петровичу), жіночі – -о (Петрівно). Ще приклади: Микита – Микито, Наталя – Наталю, Ілля – Ілле, Юрій – Юрію.",
+			"example": "Знайдіть форму називного відмінка. Визначте, чи це ім’я, по батькові, загальна назва чи прізвище. Потім виберіть закінчення за групою та перевірте чергування приголосних. У ввічливому звертанні змінюйте всі загальні назви й імена: пані вчителько, Олено Петрівно, друже Тарасе. Коли звертаєтеся зі словом «пан» і чоловічим прізвищем, загальну назву ставте в кличному: пане Коваленку; правопис допускає тут і називний прізвища (пане Коваленко). Прізвища прикметникового типу мають форму прикметника: пане Малиновський. Жіночі прізвища на зразок Коваленко чи Мельник не змінюються: пані Мельник. Пишучи листа, окремо перевірте привітання: саме в ньому звертань найбільше, наприклад «Шановна Ларисо Григорівно».",
+			"mistakes": "Завдання: зверніться зі словом «пан» до чоловіка, якого звуть Ігнат Васильович. Крок 1: пан – іменник твердої групи, отже пане. Крок 2: Ігнат – чоловіче ім’я твердої групи, отже Ігнате. Крок 3: по батькові на -ич, отже Васильовичу. Маємо: пане Ігнате Васильовичу. Кожне з трьох слів отримує своє закінчення, тому не переносьте закінчення одного слова на інші. Спробуйте самі: зверніться до людини на ім’я Софія Андріївна. (Відповідь: Софіє Андріївно.)",
+			"practice": "Деякі слова мають дві нормативні форми, тому в разі сумніву звіряйтеся зі словником. Типові помилки: залишати називний («пане вчитель» замість пане вчителю); писати -е замість -ю в словах м’якої групи («учителе»); забувати про чергування (друг – друже, а не «другу»); змінювати жіноче прізвище, яке має лишатися незмінним. Коми при звертанні вивчає синтаксис. Прикметник при звертанні має таку саму форму, як у називному: шановний добродію, люба сестро.",
+			"related": "Родовий відмінок: -а (-я) чи -у (-ю) (#71); Відмінювання та правопис займенників (#101); Стилі мовлення та їхні ознаки (#189)"
+		}
+	}
+}

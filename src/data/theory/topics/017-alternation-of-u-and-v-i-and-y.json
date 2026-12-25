@@ -1,0 +1,52 @@
+{
+	"n": 17,
+	"slug": "017-alternation-of-u-and-v-i-and-y",
+	"title": {
+		"en": "Alternation of u and v, i and y (у–в, і–й)",
+		"ua": "Чергування у–в, і–й"
+	},
+	"short": {
+		"en": "Ukrainian changes у to в and і to й, and back, so that speech sounds smooth. The aim is to avoid several consonants or several vowels in a row. Between consonants we use у and і: брат у школі (the brother is at school), брат і сестра (brother and sister). Between vowels we use в and й: була в Одесі (was in Odesa), Оля й Іван (Olia and Ivan). The first letter of the next word matters too: before в and ф we write у.",
+		"ua": "В українській мові у чергується з в, а і з й, щоб мовлення було милозвучним, тобто без кількох приголосних чи голосних поспіль. Між приголосними вживаємо у та і: брат у школі, брат і сестра. Між голосними вживаємо в та й: була в Одесі, Оля й Іван. Важить і те, чим починається наступне слово: перед в та ф пишуть у."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The rule comes from euphony, the pleasant and easy sound of speech. Without it a phrase becomes hard to say: a cluster like \"брат в вагоні\" (brother in the train car) makes the tongue stumble. The choice applies to the prepositions у and в, the conjunctions і and й, and to the first sound of many words: учитель and вчитель (teacher), уже and вже (already).",
+			"rules": "Look at the neighbors on both sides. A vowel letter у or і adds a syllable and separates consonants. The consonant sounds в and й join with a vowel and do not create a new syllable, so they separate vowels without a gap. So the choice depends on the neighboring sounds, not on meaning: the same word may take в in one sentence and у in another.",
+			"method": "Use у between consonants: Наш учитель (our teacher). Use у at the beginning of a sentence before a consonant: У лісі тихо (it is quiet in the forest). Use у before words beginning with в or ф, and with clusters such as льв, св, тв, хв: був у Львові (was in Lviv), стояв у воді (stood in the water), лежить у футлярі (lies in a case). Use в between vowels: Вона в офісі (she is at the office). Use в after a vowel before most consonants: пішла в садок (went to the garden). Use і between consonants: ліс і поле (forest and field); at the beginning of a sentence: І знову весна (spring again); before words beginning with й, є, ї, ю, я: Марко і Юлія (Marko and Yuliia). Use й between vowels: мама й Андрій (mom and Andrii); after a vowel before a consonant: земля й небо (earth and sky). After a pause, shown in writing by a comma or another mark, we write у before a consonant: Я знаю, у місті тихо (I know, it is quiet in the city). The first sounds of words alternate in the same way: увесь and ввесь (all), учора and вчора (yesterday), усі and всі (everyone), іти and йти (to go), імовірно and ймовірно (probably). Compare: він мусить іти (he has to go), but вона йде (she is going).",
+			"example": "First, find the gap with у/в or і/й. Second, write down the last sound of the word before it and the first sound of the word after it. Third, check the special cases: the beginning of a sentence, a pause, the letters в, ф, the clusters льв, св, тв, хв, the letters й, є, ї, ю, я, a contrast of two ideas. Fourth, read the phrase aloud. If the next word begins with я, ю or є, remember that at the start of a word these letters stand for two sounds, the first being [й]. That is why another [й] before them is awkward. When a sentence has several conjunctions in a row, та can replace one of them: хліб і сіль та вода (bread and salt, and water).",
+			"mistakes": "Fill the gaps: Діти гралися ... парку; Олена ... Ярослав пішли додому. In the first sentence гралися ends in a vowel and парку begins with a consonant, so we write в: гралися в парку. In the second, Ярослав begins with я, so we write і: Олена і Ярослав. Try it: він жив ... Франківську (у or в?). (Answer: у, because the next word begins with ф.)",
+			"practice": "Some words never alternate: увага (attention), умова (condition), узбережжя (coast), указ (decree), влада (power), власний (own), властивість (property). In some pairs у and в give different meanings: вправа (exercise) and управа (board of management), вдача (temper) and удача (luck), вклад (deposit, contribution) and уклад (way of life). Proper names and foreign words keep their spelling: Угорщина (Hungary), університет (university). When two ideas are contrasted, і does not change to й: батьки і діти (parents and children), правда і кривда (truth and falsehood). Common mistakes: putting в before words with в or ф, writing й before я or ю, changing fixed words. Do not choose by habit: check both neighbors every time, not only the word before.",
+			"related": "Spelling of prefixes (#37); Paronyms: similar words with different meanings (#57); Commas in compound sentences (#172)"
+		},
+		"ua": {
+			"idea": "Правило випливає з милозвучності, тобто приємного й легкого звучання мови. Без нього фразу важко вимовити: на сполученні «брат в вагоні» язик спотикається. Вибір стосується прийменників у та в, сполучників і та й, а також початкового звука багатьох слів: учитель і вчитель, уже і вже.",
+			"rules": "Дивіться на сусідів з обох боків. Голосні у та і утворюють склад і розділяють приголосні. Приголосні звуки в та й поєднуються з голосним і нового складу не утворюють, тому плавно розводять голосні. Отже, чергування залежить не від значення слова, а від звуків поруч: те саме слово в одному реченні матиме в, а в іншому у.",
+			"method": "У пишуть між приголосними: наш учитель. У пишуть на початку речення перед приголосним: У лісі тихо. У пишуть перед словами, що починаються на в, ф, а також на сполучення на зразок льв, св, тв, хв: був у Львові, стояв у воді, лежить у футлярі. В пишуть між голосними: вона в офісі. В пишуть після голосного перед більшістю приголосних: пішла в садок. І пишуть між приголосними: ліс і поле; на початку речення: І знову весна; перед словами на й, є, ї, ю, я: Марко і Юлія. Й пишуть між голосними: мама й Андрій; після голосного перед приголосним: земля й небо. Після паузи, яку на письмі показує кома чи інший розділовий знак, перед приголосним пишуть у: Я знаю, у місті тихо. Так само чергуються початкові звуки слів: увесь і ввесь, учора і вчора, усі та всі, іти та йти, імовірно та ймовірно. Порівняйте: він мусить іти, але вона йде; усі прийшли, але ми всі тут.",
+			"example": "Спочатку знайдіть місце з пропуском у чи в, і чи й. Потім випишіть останній звук слова перед пропуском і перший звук слова після нього. Далі перевірте особливі випадки: початок речення, паузу, літери в, ф, сполучення льв, св, тв, хв, літери й, є, ї, ю, я, зіставлення двох понять. Наостанок прочитайте фразу вголос. Якщо сусіднє слово починається на я, ю, є, пам’ятайте, що ці літери на початку слова позначають два звуки, перший із яких [й]. Саме тому перед ними незручно ставити ще один [й]. Коли в реченні кілька сполучників поспіль, замість одного з них інколи зручно вжити та: хліб і сіль та вода.",
+			"mistakes": "Заповніть пропуски: Діти гралися ... парку; Олена ... Ярослав пішли додому. У першому реченні слово гралися закінчується голосним, а парку починається приголосним, тому пишемо в: гралися в парку. У другому слово Ярослав починається з я, тому пишемо і: Олена і Ярослав. Спробуйте самі: він жив ... Франківську (у чи в?). (Відповідь: у, бо наступне слово починається на ф.)",
+			"practice": "Деякі слова не чергуються: увага, умова, узбережжя, указ, влада, власний, властивість. У деяких парах у та в розрізняють значення: вправа і управа, вдача й удача, вклад і уклад. Власні назви та слова іншомовного походження зберігають написання: Угорщина, університет. Коли зіставляють два поняття, і не змінюють на й: батьки і діти, правда і кривда. Типові помилки: писати в перед словами на в чи ф, писати й перед я чи ю, змінювати сталі слова. Не замінюйте літеру лише за звичкою: щоразу перевіряйте обох сусідів, а не тільки попереднє слово.",
+			"related": "Правопис префіксів (#37); Пароніми (#57); Кома в складносурядному реченні (#172)"
+		}
+	}
+}
