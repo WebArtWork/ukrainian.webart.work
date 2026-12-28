@@ -5,7 +5,41 @@ const theories = JSON.parse(await readFile('src/data/theory/theories.json', 'utf
 const site = JSON.parse(await readFile('content/site.json', 'utf8'));
 const built = 'dist/app/browser';
 const escapeHtml = (value) =>
-	value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+	value
+		.replaceAll('&', '&amp;')
+		.replaceAll('\u00a0', '&nbsp;')
+		.replaceAll('<', '&lt;')
+		.replaceAll('>', '&gt;');
+const decodeHtml = (value) =>
+	value
+		.replaceAll('&nbsp;', '\u00a0')
+		.replaceAll('&quot;', '"')
+		.replaceAll('&#39;', "'")
+		.replaceAll('&lt;', '<')
+		.replaceAll('&gt;', '>')
+		.replaceAll('&amp;', '&');
+
+/** The value of one attribute of the only tag that has the given `name="value"` pair, or undefined. */
+function readTag(html, tag, marker, attribute) {
+	const tags = (html.match(new RegExp(`<${tag}\\b[^>]*>`, 'g')) ?? []).filter((item) => item.includes(marker));
+	assert.ok(tags.length < 2, `more than one ${marker}`);
+	const value = tags[0]?.match(new RegExp(`\\b${attribute}="([^"]*)"`))?.[1];
+	return value === undefined ? undefined : decodeHtml(value);
+}
+
+/** Reads the tags in the head themselves: the page text and `og:url` hold the same words and address. */
+function checkMetadata(html, route, theory) {
+	const title = decodeHtml(html.match(/<title>([^<]*)<\/title>/)?.[1] ?? '');
+	const description = theory.short.ua.replace(/\s+/g, ' ').slice(0, 180);
+	assert.equal(readTag(html, 'link', 'rel="canonical"', 'href'), `${site.siteUrl}${route}/`, `${route}: canonical link`);
+	assert.ok(title.startsWith(theory.title.ua), `${route}: Ukrainian <title>, got "${title}"`);
+	for (const marker of ['property="og:title"', 'name="twitter:title"']) {
+		assert.ok(readTag(html, 'meta', marker, 'content')?.startsWith(theory.title.ua), `${route}: Ukrainian ${marker}`);
+	}
+	for (const marker of ['name="description"', 'property="og:description"', 'name="twitter:description"']) {
+		assert.equal(readTag(html, 'meta', marker, 'content')?.trim(), description.trim(), `${route}: Ukrainian ${marker}`);
+	}
+}
 
 async function readPage(route) {
 	const html = await readFile(`${built}${route === '/' ? '' : route}/index.html`, 'utf8');
@@ -35,7 +69,7 @@ for (const theory of theories) {
 	const html = await readPage(route);
 	assert.ok(html.includes(escapeHtml(theory.title.ua)), `${route}: Ukrainian title not rendered`);
 	assert.ok(html.includes(escapeHtml(theory.short.ua)), `${route}: Ukrainian summary not rendered`);
-	assert.ok(html.includes(`${site.siteUrl}${route}`), `${route}: missing canonical address`);
+	checkMetadata(html, route, theory);
 	checkImage(html, route, theoryImage);
 	assert.ok(short.includes(escapeHtml(theory.short.ua)), `${route}: missing from the short print`);
 	for (const text of Object.values(theory.full.ua)) {

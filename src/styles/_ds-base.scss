@@ -112,5 +112,8 @@
 .ds .ds-chip:hover:not([aria-pressed="true"]){background:color-mix(in oklab,var(--foreground,oklch(0.2 0 0)) 4%,var(--background,oklch(1 0 0)));color:var(--foreground,oklch(0.2 0 0));border-color:color-mix(in oklab,var(--foreground,oklch(0.2 0 0)) 28%,var(--border,oklch(0.88 0 0)))}
 }
 
+/* Keyboard focus stays visible over the hover border and the dark theme's own field shadow. */
+.ds .ds-input:focus-visible,.ds .ds-textarea:focus-visible,.ds .ds-select:focus-visible{outline:2px solid var(--ring,var(--primary,oklch(0.45 0.15 264)));outline-offset:2px}
+
 /* Selection adopts the accent, matching the real systems */
 .ds ::selection{background:var(--primary,oklch(0.45 0.15 264));color:var(--primary-foreground,oklch(1 0 0))}
