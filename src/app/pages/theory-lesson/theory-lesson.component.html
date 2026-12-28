@@ -55,7 +55,7 @@
 
 	<div class="flex flex-wrap gap-2 print:hidden">
 		<button
-			class="ds-btn ds-btn-outline"
+			class="ds-btn ds-btn-outline min-h-11"
 			type="button"
 			[attr.aria-expanded]="expanded()"
 			(click)="expanded.set(!expanded())"
@@ -63,7 +63,7 @@
 			{{ (expanded() ? 'Show short version' : 'Show full version') | t }}
 		</button>
 		<button
-			class="ds-btn"
+			class="ds-btn min-h-11"
 			[class]="studied() ? 'ds-btn-primary' : 'ds-btn-outline'"
 			type="button"
 			[attr.aria-pressed]="studied()"
@@ -72,7 +72,7 @@
 			{{ (studied() ? 'Studied' : 'Mark as studied') | t }}
 		</button>
 		<button
-			class="ds-btn ds-btn-ghost"
+			class="ds-btn ds-btn-ghost min-h-11"
 			type="button"
 			(click)="print(expanded() ? 'full' : 'short')"
 		>
@@ -86,14 +86,14 @@
 		[attr.aria-label]="'Other theories' | t"
 	>
 		@if (near.prev; as prev) {
-			<a class="min-w-0 flex-1" [routerLink]="['/theory', prev.slug]"
+			<a class="flex min-h-11 min-w-0 flex-1 flex-col justify-center" [routerLink]="['/theory', prev.slug]"
 				>← {{ prev.title[lang()] }}</a
 			>
 		} @else {
 			<span class="flex-1"></span>
 		}
 		@if (near.next; as next) {
-			<a class="min-w-0 flex-1 text-right" [routerLink]="['/theory', next.slug]"
+			<a class="flex min-h-11 min-w-0 flex-1 flex-col items-end justify-center text-right" [routerLink]="['/theory', next.slug]"
 				>{{ next.title[lang()] }} →</a
 			>
 		}

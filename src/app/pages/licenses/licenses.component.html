@@ -9,9 +9,9 @@
 		<h2 class="m-0! -mb-1! text-lg font-semibold tracking-tight">{{ 'This app' | t }}</h2>
 		<p class="leading-relaxed">
 			{{ 'Ukrainian is free software, released under this license:' | t }}
-			<a href="/LICENSE.txt" target="_blank" rel="noopener"
-				>GNU General Public License, version 3</a
-			>.
+			<a class="flex min-h-11 w-full items-center" href="/LICENSE.txt" target="_blank" rel="noopener">
+				GNU General Public License, version 3
+			</a>
 			{{
 				'You may use, study, share and change it under that license. It comes with no warranty.'
 					| t
@@ -19,7 +19,9 @@
 		</p>
 		<p class="leading-relaxed">
 			{{ 'The full source code of the website and the apps:' | t }}
-			<a [href]="sourceUrl" target="_blank" rel="noopener">{{ sourceLabel }}</a>
+			<a class="flex min-h-11 w-full items-center [overflow-wrap:anywhere]" [href]="sourceUrl" target="_blank" rel="noopener">
+				{{ sourceLabel }}
+			</a>
 		</p>
 	</section>
 
@@ -55,10 +57,9 @@
 		</ul>
 		<p class="text-sm text-mute">
 			{{ 'Every package in the app, with its license text:' | t }}
-			<a href="/3rdpartylicenses.txt" target="_blank" rel="noopener">{{
+			<a class="flex min-h-11 w-full items-center" href="/3rdpartylicenses.txt" target="_blank" rel="noopener">{{
 				'third-party licenses' | t
-			}}</a
-			>.
+			}}</a>
 		</p>
 	</section>
 </article>

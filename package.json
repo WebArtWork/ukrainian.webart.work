@@ -5,7 +5,7 @@
 	"scripts": {
 		"start": "node --max-old-space-size=8192 node_modules/@angular/cli/bin/ng.js serve",
 		"build": "node --max-old-space-size=8192 node_modules/@angular/cli/bin/ng.js build --configuration=production && node tools/licenses/copy-licenses.mjs",
-		"build:seo": "npm run theories:import && npm run build && edu-content sitemap && edu-content check --built",
+		"build:seo": "npm run theories:import && npm run build && edu-content sitemap && edu-content check && node tools/seo/check-ukrainian.mjs",
 		"theories:import": "edu-content import",
 		"check:content": "edu-content check",
 		"check:practice": "node tools/practice/check-practice.mjs",

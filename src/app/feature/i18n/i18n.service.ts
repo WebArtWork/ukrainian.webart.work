@@ -1,13 +1,13 @@
-import { effect, inject, Service } from '@angular/core';
+import { inject, Service } from '@angular/core';
 import { LanguageService, TranslateService } from '@wawjs/ngx-translate';
 import { environment } from '../../../environments/environment';
 
 export type I18nVars = Record<string, string | number | null | undefined>;
 
 /**
- * The app's texts in the active language. English is the source: every text is written in English in
- * the code and looked up in /i18n/<language>.json (or a page bundle, see usePage). Placeholders are
- * `{name}`; a text with `|` is a plural, `"{count} game|{count} games"`, picked by `vars.count`.
+ * The app's texts in the active language. English keys in templates are looked up in the registered
+ * dictionaries. Placeholders use `{name}` and plural strings use `|` to separate forms.
+ * The value of `vars.count` selects the plural form.
  */
 @Service()
 export class I18nService {
@@ -26,30 +26,6 @@ export class I18nService {
 
 	setLanguage(code: string): Promise<void> {
 		return this._translate.setLanguage(code);
-	}
-
-	/**
-	 * Loads a page's own translations from `<folder><language>.json`, now and on every language change.
-	 * Call from a component constructor; for long texts that only one page shows, like a theory lesson.
-	 */
-	usePage(folder: string): void {
-		effect(() => void this.loadPage(folder, this.language()));
-	}
-
-	/** Loads one page bundle for a language, for a page that only learns which one it needs after it loads. */
-	loadPage(folder: string, language: string | undefined): Promise<void> {
-		return this.loadPages([folder], language);
-	}
-
-	/**
-	 * Loads several page bundles at once, e.g. every lesson for printing. One call: parallel loads would
-	 * each merge into the same starting set, and the last to finish would drop the others.
-	 */
-	async loadPages(folders: string[], language: string | undefined): Promise<void> {
-		if (!language || language === environment.defaultLanguage || !folders.length) return;
-		// the base file first, so the page texts are merged into it rather than overwritten by it
-		await this._translate.loadTranslations(language);
-		await this._translate.loadExtraTranslations(folders, { language });
 	}
 }
 

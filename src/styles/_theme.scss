@@ -3,8 +3,8 @@
   color-scheme: light;
 
   /* brand / actions */
-  --c-primary: #d7d71d;
-  --c-primary-hover: #c5c519;
+  --c-primary: #1f6fb2;
+  --c-primary-hover: #18598f;
   --c-secondary: #c53d3d;
   --c-secondary-hover: #962a2a;
 
@@ -50,11 +50,11 @@
   --sp-20: 96px;
 
   /* labels over the 3D World: its hall looks the same in both modes */
-  --world-sky: #dde6f6;
-  --world-panel: #10204f;
-  --world-press: #2f5fd0;
+  --world-sky: #deedfc;
+  --world-panel: #112c4b;
+  --world-press: #1f6fb2;
   --world-text: #ffffff;
-  --world-text-soft: #d6e2fb;
+  --world-text-soft: #dfedfd;
 
   /* layout */
   --container: 1210px;
@@ -67,7 +67,7 @@
   --motion-slow: 0.4s;
 
   /* focus */
-  --focus-ring: 0 0 0 3px rgba(215, 215, 29, 0.35);
+  --focus-ring: 0 0 0 3px rgb(31 111 178 / 0.4);
 }
 
 /* ========= modes ========= */
@@ -91,7 +91,7 @@ html[data-mode='dark'] {
   --c-placeholder: #d3cdcd;
 
   /* focus (keeps using primary) */
-  --focus-ring: 0 0 0 3px rgba(215, 215, 29, 0.35);
+  --focus-ring: 0 0 0 3px rgb(31 111 178 / 0.4);
 }
 
 /* ========= density ========= */

@@ -1,74 +1,76 @@
 {
 	"_id": "",
-	"logo": "/logo.svg",
-	"name": "Ukrainian",
-	"title": "Ukrainian | Learn it, practise it, prove it",
-	"description": "30 Ukrainian theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"logo": "/logo.png",
+	"name": "Українська мова",
+	"title": "Українська мова | Вивчайте й практикуйтеся",
+	"description": "Уроки української мови з короткими й докладними поясненнями, прикладами та вправами українською й англійською.",
 	"siteUrl": "https://ukrainian.webart.work",
-	"image": "https://ukrainian.webart.work/logo.svg",
+	"image": "https://ukrainian.webart.work/logo.png",
 	"defaultSeo": {
-		"title": "Ukrainian | Learn it, practise it, prove it",
-		"description": "30 Ukrainian theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+		"title": "Українська мова | Вивчайте й практикуйтеся",
+		"description": "Уроки української мови з короткими й докладними поясненнями, прикладами та вправами українською й англійською.",
 		"image": "/seo/cover.jpg"
 	},
 	"pageSeo": {
 		"/": {
-			"title": "Ukrainian | Learn it, practise it, prove it",
-			"description": "30 Ukrainian theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+			"title": "Українська мова | Вивчайте й практикуйтеся",
+			"description": "Уроки української мови з короткими й докладними поясненнями, прикладами та вправами українською й англійською.",
 			"image": "/seo/cover.jpg"
 		},
 		"/theory": {
-			"title": "Ukrainian theories",
-			"description": "Explore all 30 Ukrainian theories across 19 topics, short and detailed.",
-			"image": "/seo/cover.jpg"
+			"title": "Теорії з української мови",
+			"description": "Читайте короткі й докладні уроки з української мови.",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/short": {
-			"title": "Print short Ukrainian theories",
-			"robots": "noindex, nofollow"
+			"title": "Короткі теорії з української мови",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/theory/print/full": {
-			"title": "Print full Ukrainian theories",
-			"robots": "noindex, nofollow"
+			"title": "Повні теорії з української мови",
+			"robots": "noindex, nofollow",
+			"image": "/seo/theory.jpg"
 		},
 		"/practice": {
-			"title": "Ukrainian practice",
-			"description": "Ukrainian questions on every lesson, checked instantly, with a rating that follows your progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Практика з української мови",
+			"description": "Вправляйтеся з української мови й одразу отримуйте результат.",
+			"image": "/seo/practice.jpg"
 		},
 		"/climb": {
-			"title": "Ukrainian climb",
-			"description": "Ukrainian questions matched to your rank: answer one and you climb, miss one and you drop.",
-			"image": "/seo/cover.jpg"
+			"title": "Сходження",
+			"description": "Відповідайте на запитання відповідно до вашого рейтингу й просувайтеся далі.",
+			"image": "/seo/climb.jpg"
 		},
 		"/world": {
-			"title": "Ukrainian World",
-			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
-			"image": "/seo/cover.jpg"
+			"title": "Світ української мови",
+			"description": "Відвідуйте тематичні зали, читайте теорії та відповідайте на запитання.",
+			"image": "/seo/world.jpg"
 		},
 		"/privacy": {
-			"title": "Privacy policy",
-			"description": "How Ukrainian handles account information and study progress.",
-			"image": "/seo/cover.jpg"
+			"title": "Політика конфіденційності",
+			"description": "Як ми обробляємо дані облікового запису й навчального прогресу.",
+			"image": "/seo/privacy.jpg"
 		},
 		"/support": {
-			"title": "Support",
-			"description": "Contact the Ukrainian learning platform team.",
-			"image": "/seo/cover.jpg"
+			"title": "Підтримка",
+			"description": "Зв’яжіться з командою навчальної платформи Українська мова.",
+			"image": "/seo/support.jpg"
 		},
 		"/licenses": {
-			"title": "Licenses and credits",
-			"description": "Software licenses and credits for Ukrainian.",
-			"image": "/seo/cover.jpg"
+			"title": "Ліцензії та подяки",
+			"description": "Ліцензії програмного забезпечення та подяки авторам.",
+			"image": "/seo/licenses.jpg"
 		},
 		"/sign-in": {
-			"title": "Sign in",
+			"title": "Увійти",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/sign-in.jpg"
 		},
 		"/profile": {
-			"title": "Your Ukrainian profile",
+			"title": "Ваш профіль",
 			"robots": "noindex, nofollow",
-			"image": "/seo/cover.jpg"
+			"image": "/seo/profile.jpg"
 		},
 		"/theory/003-stress-words-that-are-often-mispronounced": {
 			"title": "Stress: words that are often mispronounced",
