@@ -17,7 +17,7 @@ import { TopbarComponent } from './layouts/topbar/topbar.component';
 	imports: [RouterOutlet, TopbarComponent, FooterComponent],
 	template: `
 		<!-- The topbar and footer stay put; pages fit between them and scroll only where they grow. -->
-		<div class="ds flex h-dvh flex-col overflow-hidden">
+		<div class="ds flex h-dvh flex-col">
 			<app-topbar />
 			<main #main class="relative min-h-0 flex-1 overflow-y-auto overscroll-contain">
 				<router-outlet />

@@ -1,7 +1,6 @@
-import { Component, inject } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { AskLinkComponent } from '../../components/ask-link/ask-link.component';
-import { I18nService } from '../../feature/i18n/i18n.service';
 import { TPipe } from '../../feature/i18n/t.pipe';
 import { CONTACT_EMAIL, SOURCE_URL } from '../../feature/legal/legal.const';
 
@@ -13,8 +12,4 @@ import { CONTACT_EMAIL, SOURCE_URL } from '../../feature/legal/legal.const';
 export class SupportComponent {
 	protected readonly email = CONTACT_EMAIL;
 	protected readonly issuesUrl = SOURCE_URL + '/issues';
-
-	constructor() {
-		inject(I18nService).usePage('/i18n/pages/support/');
-	}
 }

@@ -18,10 +18,14 @@ import { provideNgxCore } from '@wawjs/ngx-core';
 import { provideTranslate } from '@wawjs/ngx-translate';
 import { provideNgxUi } from '@wawjs/ngx-ui';
 import { environment } from '../environments/environment';
+import english from '../i18n/en.json';
+import ukrainian from '../i18n/ua.json';
+import ukrainianLicenses from '../i18n/pages/licenses/ua.json';
+import ukrainianPrivacy from '../i18n/pages/privacy/ua.json';
+import ukrainianSupport from '../i18n/pages/support/ua.json';
 import { routes } from './app.routes';
 import { BootstrapService } from './feature/bootstrap/bootstrap.service';
 import { companyProfile } from './feature/company/company.data';
-import { deviceLanguage } from './feature/i18n/device-language';
 
 const initializeBootstrapData = (bootstrapService: BootstrapService) => () =>
 	bootstrapService.initialize();
@@ -56,8 +60,10 @@ export const appConfig: ApplicationConfig = {
 		provideTranslate({
 			defaultLanguage: environment.defaultLanguage,
 			languages: environment.languages,
-			folder: '/i18n/',
-			detectLanguage: [deviceLanguage],
+			translations: {
+				en: english,
+				ua: { ...ukrainian, ...ukrainianLicenses, ...ukrainianPrivacy, ...ukrainianSupport },
+			},
 		}),
 		{
 			provide: APP_INITIALIZER,

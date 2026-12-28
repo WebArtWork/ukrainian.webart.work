@@ -1,6 +1,5 @@
-import { Component, inject } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { I18nService } from '../../feature/i18n/i18n.service';
 import { TPipe } from '../../feature/i18n/t.pipe';
 import { CONTACT_EMAIL } from '../../feature/legal/legal.const';
 
@@ -15,8 +14,4 @@ import { CONTACT_EMAIL } from '../../feature/legal/legal.const';
 export class PrivacyComponent {
 	protected readonly updated = '7 November 2026';
 	protected readonly email = CONTACT_EMAIL;
-
-	constructor() {
-		inject(I18nService).usePage('/i18n/pages/privacy/');
-	}
 }

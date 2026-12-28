@@ -11,10 +11,10 @@
 				{{ 'English and Ukrainian. Short and detailed explanations.' | t }}
 			</p>
 			<div class="flex flex-wrap gap-2">
-				<a class="ds-btn ds-btn-primary" [routerLink]="['/theory', sample.slug]">{{
+				<a class="ds-btn ds-btn-primary min-h-11" [routerLink]="['/theory', sample.slug]">{{
 					'Start learning' | t
 				}}</a>
-				<a class="ds-btn ds-btn-outline" routerLink="/practice">{{ 'Start practising' | t }}</a>
+				<a class="ds-btn ds-btn-outline min-h-11" routerLink="/practice">{{ 'Start practising' | t }}</a>
 			</div>
 		</header>
 		<section class="ds-card flex flex-col gap-4 p-6" aria-labelledby="sample-title">
@@ -24,7 +24,7 @@
 			<p class="text-sm text-mute">{{ 'Sample theory' | t }}</p>
 			<p class="leading-relaxed">{{ sample.short[lang()] }}</p>
 			<a
-				class="self-start text-sm font-medium underline underline-offset-4"
+				class="inline-flex min-h-11 items-center self-start text-sm font-medium underline underline-offset-4"
 				[routerLink]="['/theory', sample.slug]"
 				>{{ 'Read this theory' | t }} →</a
 			>
@@ -35,7 +35,7 @@
 			<h2 id="topics-title" class="m-0! text-xl font-semibold">
 				{{ 'Explore the topics' | t }}
 			</h2>
-			<a class="text-sm underline underline-offset-4" routerLink="/theory"
+			<a class="inline-flex min-h-11 items-center text-sm underline underline-offset-4" routerLink="/theory"
 				>{{ 'Browse all theories' | t }} →</a
 			>
 		</div>
@@ -56,8 +56,8 @@
 		</ul>
 	</section>
 	<nav class="flex flex-wrap gap-x-5 gap-y-2 text-sm" [attr.aria-label]="'About' | t">
-		<a routerLink="/privacy">{{ 'Privacy policy' | t }}</a>
-		<a routerLink="/support">{{ 'Support' | t }}</a>
-		<a routerLink="/licenses">{{ 'Licenses and credits' | t }}</a>
+		<a class="inline-flex min-h-11 items-center" routerLink="/privacy">{{ 'Privacy policy' | t }}</a>
+		<a class="inline-flex min-h-11 items-center" routerLink="/support">{{ 'Support' | t }}</a>
+		<a class="inline-flex min-h-11 items-center" routerLink="/licenses">{{ 'Licenses and credits' | t }}</a>
 	</nav>
 </section>

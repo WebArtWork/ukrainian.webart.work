@@ -1,25 +1,25 @@
 /* Light skin: Bevel */
 html:not([data-mode='dark']) {
-  --background: oklch(0.97 0.0029 264.54);
-  --foreground: oklch(0.1593 0.0111 267.98);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.1593 0.0111 267.98);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.1593 0.0111 267.98);
-  --inner: oklch(0.9745 0.0028 264.5);
-  --inner-foreground: oklch(0.1593 0.0111 267.98);
-  --primary: oklch(0.5418 0.1798 264.36);
-  --primary-from: oklch(0.59 0.175 264.6);
-  --primary-to: oklch(0.505 0.183 263.4);
-  --primary-hover-from: oklch(0.625 0.168 264.8);
-  --primary-hover-to: oklch(0.54 0.18 263.6);
-  --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(1 0 0);
-  --secondary-foreground: oklch(0.1593 0.0111 267.98);
-  --muted: oklch(0.9584 0.0033 264.5);
-  --muted-foreground: oklch(0.54 0.0234 264.36);
-  --accent: oklch(0.9505 0.0119 264.5);
-  --accent-foreground: oklch(0.4 0.14 264);
+  --background: #f1f6fb;
+  --foreground: #142942;
+  --card: #fbfdff;
+  --card-foreground: #142942;
+  --popover: #fbfdff;
+  --popover-foreground: #142942;
+  --inner: #e8f1f9;
+  --inner-foreground: #142942;
+  --primary: #1f6fb2;
+  --primary-from: #1c68a8;
+  --primary-to: #185083;
+  --primary-hover-from: #1f6cb0;
+  --primary-hover-to: #165287;
+  --primary-foreground: #fffdf5;
+  --secondary: #fcfdff;
+  --secondary-foreground: #172d46;
+  --muted: #e6eff8;
+  --muted-foreground: #486078;
+  --accent: #e2effb;
+  --accent-foreground: #144c81;
   --destructive: oklch(0.5762 0.2149 25.5);
   --destructive-from: oklch(0.624 0.208 25.9);
   --destructive-to: oklch(0.539 0.216 25.2);
@@ -28,11 +28,11 @@ html:not([data-mode='dark']) {
   --warning: oklch(0.6802 0.1568 62);
   --text: var(--foreground);
   --muted-text: var(--muted-foreground);
-  --strong: oklch(0.3382 0.0208 265.5);
-  --track: oklch(0.9306 0.0058 264.53);
+  --strong: #233c58;
+  --track: #c3d6e8;
   --border: var(--track);
-  --input: oklch(1 0 0);
-  --ring: oklch(0.5418 0.1798 264.36);
+  --input: #fbfdff;
+  --ring: #1668a8;
   --radius: 1.25rem;
   --radius-device: 3.375rem;
   /* No bundled font: Inter puts the stress mark of Cyrillic letters in the wrong place. */
@@ -43,29 +43,29 @@ html:not([data-mode='dark']) {
   --tracking-title: -0.0438rem;
   --tracking-heading: -0.0375rem;
   --tracking-body: 0.0188rem;
-  --shadow-ring: 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.06);
-  --shadow-xs: 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.05), 0 0.0625rem 0.0625rem -0.0313rem oklch(0.1593 0.0111 267.98 / 0.06);
-  --shadow-sm: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9), 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.055), 0 0.0625rem 0.125rem -0.0625rem oklch(0.1593 0.0111 267.98 / 0.08);
-  --shadow-md: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9), 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.055), 0 0.0625rem 0.125rem -0.0625rem oklch(0.1593 0.0111 267.98 / 0.08), 0 0.5rem 1.25rem -0.75rem oklch(0.1593 0.0111 267.98 / 0.18);
-  --shadow-lg: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9), 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.06), 0 0.125rem 0.25rem -0.125rem oklch(0.1593 0.0111 267.98 / 0.08), 0 1rem 2rem -1rem oklch(0.1593 0.0111 267.98 / 0.22);
-  --shadow-xl: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9), 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.07), 0 0.25rem 0.5rem -0.25rem oklch(0.1593 0.0111 267.98 / 0.1), 0 1.75rem 3.5rem -1.5rem oklch(0.1593 0.0111 267.98 / 0.26);
+  --shadow-ring: 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.06);
+  --shadow-xs: 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.05), 0 0.0625rem 0.0625rem -0.0313rem oklch(0.22 0.046 248 / 0.06);
+  --shadow-sm: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9), 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.055), 0 0.0625rem 0.125rem -0.0625rem oklch(0.22 0.046 248 / 0.08);
+  --shadow-md: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9), 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.055), 0 0.0625rem 0.125rem -0.0625rem oklch(0.22 0.046 248 / 0.08), 0 0.5rem 1.25rem -0.75rem oklch(0.22 0.046 248 / 0.18);
+  --shadow-lg: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9), 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.06), 0 0.125rem 0.25rem -0.125rem oklch(0.22 0.046 248 / 0.08), 0 1rem 2rem -1rem oklch(0.22 0.046 248 / 0.22);
+  --shadow-xl: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9), 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.07), 0 0.25rem 0.5rem -0.25rem oklch(0.22 0.046 248 / 0.1), 0 1.75rem 3.5rem -1.5rem oklch(0.22 0.046 248 / 0.26);
   --shadow-s: var(--shadow-sm);
   --shadow-m: var(--shadow-md);
   --shadow-l: var(--shadow-lg);
   --shadow-card: var(--shadow-md);
   --shadow-card-hover: var(--shadow-lg);
-  --shadow-inset: inset 0 0.0625rem 0.125rem 0 oklch(0.1593 0.0111 267.98 / 0.06), inset 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.045);
-  --shadow-button: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.85), inset 0 -0.375rem 0.625rem -0.5rem oklch(0.1593 0.0111 267.98 / 0.28), 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.07), 0 0.0625rem 0.125rem oklch(0.1593 0.0111 267.98 / 0.07), 0 0.375rem 0.875rem -0.625rem oklch(0.1593 0.0111 267.98 / 0.2);
-  --shadow-button-hover: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9), inset 0 -0.375rem 0.625rem -0.5rem oklch(0.1593 0.0111 267.98 / 0.22), 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.08), 0 0.125rem 0.25rem oklch(0.1593 0.0111 267.98 / 0.08), 0 0.625rem 1.25rem -0.75rem oklch(0.1593 0.0111 267.98 / 0.26);
-  --shadow-primary: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.3), inset 0 -0.375rem 0.625rem -0.5rem oklch(0.28 0.13 263 / 0.55), 0 0 0 0.0625rem oklch(0.44 0.175 263.4 / 0.9), 0 0.0625rem 0.125rem oklch(0.3 0.14 263 / 0.24), 0 0.5rem 1.125rem -0.625rem oklch(0.3 0.14 263 / 0.4);
-  --shadow-primary-hover: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.36), inset 0 -0.375rem 0.625rem -0.5rem oklch(0.28 0.13 263 / 0.45), 0 0 0 0.0625rem oklch(0.47 0.172 263.6 / 0.9), 0 0.125rem 0.25rem oklch(0.3 0.14 263 / 0.26), 0 0.75rem 1.5rem -0.75rem oklch(0.3 0.14 263 / 0.46);
+  --shadow-inset: inset 0 0.0625rem 0.125rem 0 oklch(0.22 0.046 248 / 0.06), inset 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.045);
+  --shadow-button: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.85), inset 0 -0.375rem 0.625rem -0.5rem oklch(0.22 0.046 248 / 0.28), 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.07), 0 0.0625rem 0.125rem oklch(0.22 0.046 248 / 0.07), 0 0.375rem 0.875rem -0.625rem oklch(0.22 0.046 248 / 0.2);
+  --shadow-button-hover: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9), inset 0 -0.375rem 0.625rem -0.5rem oklch(0.22 0.046 248 / 0.22), 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.08), 0 0.125rem 0.25rem oklch(0.22 0.046 248 / 0.08), 0 0.625rem 1.25rem -0.75rem oklch(0.22 0.046 248 / 0.26);
+  --shadow-primary: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.3), inset 0 -0.375rem 0.625rem -0.5rem oklch(0.28 0.085 249 / 0.55), 0 0 0 0.0625rem oklch(0.44 0.128 248 / 0.9), 0 0.0625rem 0.125rem oklch(0.30 0.090 248 / 0.24), 0 0.5rem 1.125rem -0.625rem oklch(0.30 0.090 248 / 0.4);
+  --shadow-primary-hover: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.36), inset 0 -0.375rem 0.625rem -0.5rem oklch(0.28 0.085 249 / 0.45), 0 0 0 0.0625rem oklch(0.47 0.128 248 / 0.9), 0 0.125rem 0.25rem oklch(0.30 0.090 248 / 0.26), 0 0.75rem 1.5rem -0.75rem oklch(0.30 0.090 248 / 0.46);
   --shadow-destructive: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.3), inset 0 -0.375rem 0.625rem -0.5rem oklch(0.34 0.16 26 / 0.5), 0 0 0 0.0625rem oklch(0.49 0.212 25.4 / 0.9), 0 0.0625rem 0.125rem oklch(0.36 0.16 26 / 0.24), 0 0.5rem 1.125rem -0.625rem oklch(0.36 0.16 26 / 0.4);
   --shadow-destructive-hover: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.36), inset 0 -0.375rem 0.625rem -0.5rem oklch(0.34 0.16 26 / 0.42), 0 0 0 0.0625rem oklch(0.52 0.21 25.6 / 0.9), 0 0.125rem 0.25rem oklch(0.36 0.16 26 / 0.26), 0 0.75rem 1.5rem -0.75rem oklch(0.36 0.16 26 / 0.46);
-  --chart-1: oklch(0.42 0.165 263);
-  --chart-2: oklch(0.5418 0.1798 264.36);
-  --chart-3: oklch(0.66 0.133 265);
-  --chart-4: oklch(0.8 0.076 265.5);
-  --chart-5: oklch(0.9306 0.0058 264.53);
+  --chart-1: #133d69;
+  --chart-2: #1f6fb2;
+  --chart-3: #3887c3;
+  --chart-4: #79add7;
+  --chart-5: #cbdfef;
   --pop-blue: oklch(0.9426 0.0308 264.5);
   --pop-blue-foreground: oklch(0.4416 0.1683 264);
   --pop-green: oklch(0.9426 0.0455 158);
@@ -96,51 +96,51 @@ html:not([data-mode='dark']) {
   --radius-card: 1.25rem;
 }
 html:not([data-mode='dark']) {
-  --shadow-ring: 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.06);
-  --shadow-xs: 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.05),
-    0 0.0625rem 0.0625rem -0.0313rem oklch(0.1593 0.0111 267.98 / 0.06);
+  --shadow-ring: 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.06);
+  --shadow-xs: 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.05),
+    0 0.0625rem 0.0625rem -0.0313rem oklch(0.22 0.046 248 / 0.06);
   --shadow-sm: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9),
-    0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.055),
-    0 0.0625rem 0.125rem -0.0625rem oklch(0.1593 0.0111 267.98 / 0.08);
+    0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.055),
+    0 0.0625rem 0.125rem -0.0625rem oklch(0.22 0.046 248 / 0.08);
   --shadow-md: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9),
-    0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.055),
-    0 0.0625rem 0.125rem -0.0625rem oklch(0.1593 0.0111 267.98 / 0.08),
-    0 0.5rem 1.25rem -0.75rem oklch(0.1593 0.0111 267.98 / 0.18);
+    0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.055),
+    0 0.0625rem 0.125rem -0.0625rem oklch(0.22 0.046 248 / 0.08),
+    0 0.5rem 1.25rem -0.75rem oklch(0.22 0.046 248 / 0.18);
   --shadow-lg: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9),
-    0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.06),
-    0 0.125rem 0.25rem -0.125rem oklch(0.1593 0.0111 267.98 / 0.08),
-    0 1rem 2rem -1rem oklch(0.1593 0.0111 267.98 / 0.22);
+    0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.06),
+    0 0.125rem 0.25rem -0.125rem oklch(0.22 0.046 248 / 0.08),
+    0 1rem 2rem -1rem oklch(0.22 0.046 248 / 0.22);
   --shadow-xl: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9),
-    0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.07),
-    0 0.25rem 0.5rem -0.25rem oklch(0.1593 0.0111 267.98 / 0.1),
-    0 1.75rem 3.5rem -1.5rem oklch(0.1593 0.0111 267.98 / 0.26);
+    0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.07),
+    0 0.25rem 0.5rem -0.25rem oklch(0.22 0.046 248 / 0.1),
+    0 1.75rem 3.5rem -1.5rem oklch(0.22 0.046 248 / 0.26);
   --shadow-s: var(--shadow-sm);
   --shadow-m: var(--shadow-md);
   --shadow-l: var(--shadow-lg);
   --shadow-card: var(--shadow-md);
   --shadow-card-hover: var(--shadow-lg);
-  --shadow-inset: inset 0 0.0625rem 0.125rem 0 oklch(0.1593 0.0111 267.98 / 0.06),
-    inset 0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.045);
+  --shadow-inset: inset 0 0.0625rem 0.125rem 0 oklch(0.22 0.046 248 / 0.06),
+    inset 0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.045);
   --shadow-button: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.85),
-    inset 0 -0.375rem 0.625rem -0.5rem oklch(0.1593 0.0111 267.98 / 0.28),
-    0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.07),
-    0 0.0625rem 0.125rem oklch(0.1593 0.0111 267.98 / 0.07),
-    0 0.375rem 0.875rem -0.625rem oklch(0.1593 0.0111 267.98 / 0.2);
+    inset 0 -0.375rem 0.625rem -0.5rem oklch(0.22 0.046 248 / 0.28),
+    0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.07),
+    0 0.0625rem 0.125rem oklch(0.22 0.046 248 / 0.07),
+    0 0.375rem 0.875rem -0.625rem oklch(0.22 0.046 248 / 0.2);
   --shadow-button-hover: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.9),
-    inset 0 -0.375rem 0.625rem -0.5rem oklch(0.1593 0.0111 267.98 / 0.22),
-    0 0 0 0.0625rem oklch(0.1593 0.0111 267.98 / 0.08),
-    0 0.125rem 0.25rem oklch(0.1593 0.0111 267.98 / 0.08),
-    0 0.625rem 1.25rem -0.75rem oklch(0.1593 0.0111 267.98 / 0.26);
+    inset 0 -0.375rem 0.625rem -0.5rem oklch(0.22 0.046 248 / 0.22),
+    0 0 0 0.0625rem oklch(0.22 0.046 248 / 0.08),
+    0 0.125rem 0.25rem oklch(0.22 0.046 248 / 0.08),
+    0 0.625rem 1.25rem -0.75rem oklch(0.22 0.046 248 / 0.26);
   --shadow-primary: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.3),
-    inset 0 -0.375rem 0.625rem -0.5rem oklch(0.28 0.13 263 / 0.55),
-    0 0 0 0.0625rem oklch(0.44 0.175 263.4 / 0.9),
-    0 0.0625rem 0.125rem oklch(0.3 0.14 263 / 0.24),
-    0 0.5rem 1.125rem -0.625rem oklch(0.3 0.14 263 / 0.4);
+    inset 0 -0.375rem 0.625rem -0.5rem oklch(0.28 0.085 249 / 0.55),
+    0 0 0 0.0625rem oklch(0.44 0.128 248 / 0.9),
+    0 0.0625rem 0.125rem oklch(0.30 0.090 248 / 0.24),
+    0 0.5rem 1.125rem -0.625rem oklch(0.30 0.090 248 / 0.4);
   --shadow-primary-hover: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.36),
-    inset 0 -0.375rem 0.625rem -0.5rem oklch(0.28 0.13 263 / 0.45),
-    0 0 0 0.0625rem oklch(0.47 0.172 263.6 / 0.9),
-    0 0.125rem 0.25rem oklch(0.3 0.14 263 / 0.26),
-    0 0.75rem 1.5rem -0.75rem oklch(0.3 0.14 263 / 0.46);
+    inset 0 -0.375rem 0.625rem -0.5rem oklch(0.28 0.085 249 / 0.45),
+    0 0 0 0.0625rem oklch(0.47 0.128 248 / 0.9),
+    0 0.125rem 0.25rem oklch(0.30 0.090 248 / 0.26),
+    0 0.75rem 1.5rem -0.75rem oklch(0.30 0.090 248 / 0.46);
   --shadow-destructive: inset 0 0.0625rem 0 0 oklch(1 0 0 / 0.3),
     inset 0 -0.375rem 0.625rem -0.5rem oklch(0.34 0.16 26 / 0.5),
     0 0 0 0.0625rem oklch(0.49 0.212 25.4 / 0.9),
